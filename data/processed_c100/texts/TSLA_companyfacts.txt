@@ -1,0 +1,172 @@
+TSLA Revenues was 21,301,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-24).
+TSLA Revenues was 46,801,000,000 USD for the period 2024-01-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA Revenues was 25,500,000,000 USD for the period 2024-04-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA Revenues was 71,983,000,000 USD for the period 2024-01-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA Revenues was 25,182,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA Revenues was 97,690,000,000 USD for the period 2024-01-01 to 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+TSLA Revenues was 19,335,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-04-23).
+TSLA Revenues was 41,831,000,000 USD for the period 2025-01-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA Revenues was 22,496,000,000 USD for the period 2025-04-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA Revenues was 69,926,000,000 USD for the period 2025-01-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA Revenues was 28,095,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA Revenues was 94,827,000,000 USD for the period 2025-01-01 to 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+TSLA Revenues was 22,387,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-23).
+TSLA Revenues was 50,623,000,000 USD for the period 2026-01-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA Revenues was 28,236,000,000 USD for the period 2026-04-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA Revenues was 78,669,000,000 USD for the period 2026-01-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+TSLA Revenues was 28,046,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+TSLA RevenueFromContractWithCustomerExcludingAssessedTax was 21,301,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-24).
+TSLA RevenueFromContractWithCustomerExcludingAssessedTax was 46,801,000,000 USD for the period 2024-01-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA RevenueFromContractWithCustomerExcludingAssessedTax was 25,500,000,000 USD for the period 2024-04-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA RevenueFromContractWithCustomerExcludingAssessedTax was 71,983,000,000 USD for the period 2024-01-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA RevenueFromContractWithCustomerExcludingAssessedTax was 25,182,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA RevenueFromContractWithCustomerExcludingAssessedTax was 97,690,000,000 USD for the period 2024-01-01 to 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+TSLA RevenueFromContractWithCustomerExcludingAssessedTax was 19,335,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-04-23).
+TSLA RevenueFromContractWithCustomerExcludingAssessedTax was 41,831,000,000 USD for the period 2025-01-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA RevenueFromContractWithCustomerExcludingAssessedTax was 22,496,000,000 USD for the period 2025-04-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA RevenueFromContractWithCustomerExcludingAssessedTax was 69,926,000,000 USD for the period 2025-01-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA RevenueFromContractWithCustomerExcludingAssessedTax was 28,095,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA RevenueFromContractWithCustomerExcludingAssessedTax was 94,827,000,000 USD for the period 2025-01-01 to 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+TSLA RevenueFromContractWithCustomerExcludingAssessedTax was 22,387,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-23).
+TSLA RevenueFromContractWithCustomerExcludingAssessedTax was 50,623,000,000 USD for the period 2026-01-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA RevenueFromContractWithCustomerExcludingAssessedTax was 28,236,000,000 USD for the period 2026-04-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA RevenueFromContractWithCustomerExcludingAssessedTax was 78,669,000,000 USD for the period 2026-01-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+TSLA RevenueFromContractWithCustomerExcludingAssessedTax was 28,046,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+TSLA GrossProfit was 3,696,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-24).
+TSLA GrossProfit was 8,274,000,000 USD for the period 2024-01-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA GrossProfit was 4,578,000,000 USD for the period 2024-04-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA GrossProfit was 13,271,000,000 USD for the period 2024-01-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA GrossProfit was 4,997,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA GrossProfit was 17,450,000,000 USD for the period 2024-01-01 to 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+TSLA GrossProfit was 3,153,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-04-23).
+TSLA GrossProfit was 7,031,000,000 USD for the period 2025-01-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA GrossProfit was 3,878,000,000 USD for the period 2025-04-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA GrossProfit was 12,085,000,000 USD for the period 2025-01-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA GrossProfit was 5,054,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA GrossProfit was 17,094,000,000 USD for the period 2025-01-01 to 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+TSLA GrossProfit was 4,720,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-23).
+TSLA GrossProfit was 9,471,000,000 USD for the period 2026-01-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA GrossProfit was 4,751,000,000 USD for the period 2026-04-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA GrossProfit was 14,965,000,000 USD for the period 2026-01-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+TSLA GrossProfit was 5,494,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+TSLA OperatingIncomeLoss was 1,171,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-24).
+TSLA OperatingIncomeLoss was 2,776,000,000 USD for the period 2024-01-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA OperatingIncomeLoss was 1,605,000,000 USD for the period 2024-04-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA OperatingIncomeLoss was 5,493,000,000 USD for the period 2024-01-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA OperatingIncomeLoss was 2,717,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA OperatingIncomeLoss was 7,076,000,000 USD for the period 2024-01-01 to 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+TSLA OperatingIncomeLoss was 399,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-04-23).
+TSLA OperatingIncomeLoss was 1,322,000,000 USD for the period 2025-01-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA OperatingIncomeLoss was 923,000,000 USD for the period 2025-04-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA OperatingIncomeLoss was 2,946,000,000 USD for the period 2025-01-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA OperatingIncomeLoss was 1,624,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA OperatingIncomeLoss was 4,355,000,000 USD for the period 2025-01-01 to 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+TSLA OperatingIncomeLoss was 941,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-23).
+TSLA OperatingIncomeLoss was 1,339,000,000 USD for the period 2026-01-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA OperatingIncomeLoss was 398,000,000 USD for the period 2026-04-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA OperatingIncomeLoss was 2,057,000,000 USD for the period 2026-01-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+TSLA OperatingIncomeLoss was 718,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+TSLA NetIncomeLoss was 1,129,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-24).
+TSLA NetIncomeLoss was 1,390,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-04-23).
+TSLA NetIncomeLoss was 2,607,000,000 USD for the period 2024-01-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA NetIncomeLoss was 2,790,000,000 USD for the period 2024-01-01 to 2024-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA NetIncomeLoss was 1,478,000,000 USD for the period 2024-04-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA NetIncomeLoss was 1,400,000,000 USD for the period 2024-04-01 to 2024-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA NetIncomeLoss was 4,774,000,000 USD for the period 2024-01-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA NetIncomeLoss was 4,963,000,000 USD for the period 2024-01-01 to 2024-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA NetIncomeLoss was 2,167,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA NetIncomeLoss was 2,173,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA NetIncomeLoss was 7,091,000,000 USD for the period 2024-01-01 to 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+TSLA NetIncomeLoss was 409,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-04-23).
+TSLA NetIncomeLoss was 1,581,000,000 USD for the period 2025-01-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA NetIncomeLoss was 1,172,000,000 USD for the period 2025-04-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA NetIncomeLoss was 2,954,000,000 USD for the period 2025-01-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA NetIncomeLoss was 1,373,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA NetIncomeLoss was 3,794,000,000 USD for the period 2025-01-01 to 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+TSLA NetIncomeLoss was 477,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-23).
+TSLA NetIncomeLoss was 1,591,000,000 USD for the period 2026-01-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA NetIncomeLoss was 1,114,000,000 USD for the period 2026-04-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA NetIncomeLoss was 2,378,000,000 USD for the period 2026-01-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+TSLA NetIncomeLoss was 787,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+TSLA EarningsPerShareDiluted was 0.34 USD/shares for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-24).
+TSLA EarningsPerShareDiluted was 0.41 USD/shares for the period 2024-01-01 to 2024-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-04-23).
+TSLA EarningsPerShareDiluted was 0.76 USD/shares for the period 2024-01-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA EarningsPerShareDiluted was 0.81 USD/shares for the period 2024-01-01 to 2024-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA EarningsPerShareDiluted was 0.42 USD/shares for the period 2024-04-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA EarningsPerShareDiluted was 0.4 USD/shares for the period 2024-04-01 to 2024-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA EarningsPerShareDiluted was 1.38 USD/shares for the period 2024-01-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA EarningsPerShareDiluted was 1.43 USD/shares for the period 2024-01-01 to 2024-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA EarningsPerShareDiluted was 0.62 USD/shares for the period 2024-07-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA EarningsPerShareDiluted was 2.04 USD/shares for the period 2024-01-01 to 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+TSLA EarningsPerShareDiluted was 0.12 USD/shares for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-04-23).
+TSLA EarningsPerShareDiluted was 0.45 USD/shares for the period 2025-01-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA EarningsPerShareDiluted was 0.33 USD/shares for the period 2025-04-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA EarningsPerShareDiluted was 0.84 USD/shares for the period 2025-01-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA EarningsPerShareDiluted was 0.39 USD/shares for the period 2025-07-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA EarningsPerShareDiluted was 1.08 USD/shares for the period 2025-01-01 to 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+TSLA EarningsPerShareDiluted was 0.13 USD/shares for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-23).
+TSLA EarningsPerShareDiluted was 0.45 USD/shares for the period 2026-01-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA EarningsPerShareDiluted was 0.32 USD/shares for the period 2026-04-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA EarningsPerShareDiluted was 0.67 USD/shares for the period 2026-01-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+TSLA EarningsPerShareDiluted was 0.22 USD/shares for the period 2026-07-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+TSLA ResearchAndDevelopmentExpense was 1,151,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-24).
+TSLA ResearchAndDevelopmentExpense was 2,225,000,000 USD for the period 2024-01-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA ResearchAndDevelopmentExpense was 1,074,000,000 USD for the period 2024-04-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA ResearchAndDevelopmentExpense was 3,264,000,000 USD for the period 2024-01-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA ResearchAndDevelopmentExpense was 1,039,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA ResearchAndDevelopmentExpense was 4,540,000,000 USD for the period 2024-01-01 to 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+TSLA ResearchAndDevelopmentExpense was 1,409,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-04-23).
+TSLA ResearchAndDevelopmentExpense was 2,998,000,000 USD for the period 2025-01-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA ResearchAndDevelopmentExpense was 1,589,000,000 USD for the period 2025-04-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA ResearchAndDevelopmentExpense was 4,628,000,000 USD for the period 2025-01-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA ResearchAndDevelopmentExpense was 1,630,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA ResearchAndDevelopmentExpense was 6,411,000,000 USD for the period 2025-01-01 to 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+TSLA ResearchAndDevelopmentExpense was 1,946,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-23).
+TSLA ResearchAndDevelopmentExpense was 4,317,000,000 USD for the period 2026-01-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA ResearchAndDevelopmentExpense was 2,371,000,000 USD for the period 2026-04-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA ResearchAndDevelopmentExpense was 7,078,000,000 USD for the period 2026-01-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+TSLA ResearchAndDevelopmentExpense was 2,761,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+TSLA Assets was 109,226,000,000 USD as of 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-24).
+TSLA Assets was 112,832,000,000 USD as of 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA Assets was 119,852,000,000 USD as of 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA Assets was 122,070,000,000 USD as of 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+TSLA Assets was 125,111,000,000 USD as of 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-04-23).
+TSLA Assets was 128,567,000,000 USD as of 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA Assets was 133,735,000,000 USD as of 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA Assets was 137,806,000,000 USD as of 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+TSLA Assets was 143,724,000,000 USD as of 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-23).
+TSLA Assets was 148,524,000,000 USD as of 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA Assets was 157,517,000,000 USD as of 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+TSLA Liabilities was 44,046,000,000 USD as of 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-24).
+TSLA Liabilities was 45,569,000,000 USD as of 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA Liabilities was 49,142,000,000 USD as of 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA Liabilities was 48,390,000,000 USD as of 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+TSLA Liabilities was 49,693,000,000 USD as of 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-04-23).
+TSLA Liabilities was 50,495,000,000 USD as of 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA Liabilities was 53,019,000,000 USD as of 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA Liabilities was 54,941,000,000 USD as of 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+TSLA Liabilities was 58,922,000,000 USD as of 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-23).
+TSLA Liabilities was 61,005,000,000 USD as of 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA Liabilities was 67,628,000,000 USD as of 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+TSLA StockholdersEquity was 64,378,000,000 USD as of 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-24).
+TSLA StockholdersEquity was 66,468,000,000 USD as of 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA StockholdersEquity was 69,931,000,000 USD as of 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA StockholdersEquity was 72,913,000,000 USD as of 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+TSLA StockholdersEquity was 74,653,000,000 USD as of 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-04-23).
+TSLA StockholdersEquity was 77,314,000,000 USD as of 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA StockholdersEquity was 79,970,000,000 USD as of 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA StockholdersEquity was 82,137,000,000 USD as of 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+TSLA StockholdersEquity was 84,116,000,000 USD as of 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-23).
+TSLA StockholdersEquity was 86,858,000,000 USD as of 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA StockholdersEquity was 89,289,000,000 USD as of 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+TSLA CashAndCashEquivalentsAtCarryingValue was 11,805,000,000 USD as of 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-24).
+TSLA CashAndCashEquivalentsAtCarryingValue was 14,635,000,000 USD as of 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-07-24).
+TSLA CashAndCashEquivalentsAtCarryingValue was 18,111,000,000 USD as of 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-24).
+TSLA CashAndCashEquivalentsAtCarryingValue was 16,139,000,000 USD as of 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+TSLA CashAndCashEquivalentsAtCarryingValue was 16,352,000,000 USD as of 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-04-23).
+TSLA CashAndCashEquivalentsAtCarryingValue was 15,587,000,000 USD as of 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-24).
+TSLA CashAndCashEquivalentsAtCarryingValue was 18,289,000,000 USD as of 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-23).
+TSLA CashAndCashEquivalentsAtCarryingValue was 16,513,000,000 USD as of 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+TSLA CashAndCashEquivalentsAtCarryingValue was 16,603,000,000 USD as of 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-23).
+TSLA CashAndCashEquivalentsAtCarryingValue was 15,219,000,000 USD as of 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-23).
+TSLA CashAndCashEquivalentsAtCarryingValue was 17,853,000,000 USD as of 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).

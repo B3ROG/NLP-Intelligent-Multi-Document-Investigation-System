@@ -1,0 +1,376 @@
+{
+  "answers": {
+    "dev": {
+      "full": {
+        "ALL": {
+          "n_answerable": 13,
+          "n_unanswerable": 3,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.0,
+          "rounds": 1.54,
+          "ms": 76.0,
+          "abstention_on_unanswerable": 1.0
+        },
+        "comparison": {
+          "n_answerable": 2,
+          "n_unanswerable": 0,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.0,
+          "rounds": 2.0,
+          "ms": 110.0
+        },
+        "contradiction": {
+          "n_answerable": 2,
+          "n_unanswerable": 0,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.0,
+          "rounds": 2.0,
+          "ms": 93.0
+        },
+        "numeric_exact": {
+          "n_answerable": 3,
+          "n_unanswerable": 0,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.0,
+          "rounds": 1.0,
+          "ms": 56.0
+        },
+        "numeric_natural": {
+          "n_answerable": 3,
+          "n_unanswerable": 0,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.0,
+          "rounds": 1.0,
+          "ms": 46.0
+        },
+        "temporal": {
+          "n_answerable": 3,
+          "n_unanswerable": 0,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.0,
+          "rounds": 2.0,
+          "ms": 89.0
+        },
+        "unanswerable": {
+          "n_answerable": 0,
+          "n_unanswerable": 3,
+          "abstention_on_unanswerable": 1.0
+        }
+      },
+      "single": {
+        "ALL": {
+          "n_answerable": 13,
+          "n_unanswerable": 3,
+          "accuracy": 0.308,
+          "answered": 0.308,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.692,
+          "rounds": 1.0,
+          "ms": 55.0,
+          "abstention_on_unanswerable": 1.0
+        },
+        "comparison": {
+          "n_answerable": 2,
+          "n_unanswerable": 0,
+          "accuracy": 0.0,
+          "answered": 0.0,
+          "selective_accuracy": null,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 1.0,
+          "rounds": 1.0,
+          "ms": 64.0
+        },
+        "contradiction": {
+          "n_answerable": 2,
+          "n_unanswerable": 0,
+          "accuracy": 0.5,
+          "answered": 0.5,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.5,
+          "rounds": 1.0,
+          "ms": 55.0
+        },
+        "numeric_exact": {
+          "n_answerable": 3,
+          "n_unanswerable": 0,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.0,
+          "rounds": 1.0,
+          "ms": 52.0
+        },
+        "numeric_natural": {
+          "n_answerable": 3,
+          "n_unanswerable": 0,
+          "accuracy": 0.0,
+          "answered": 0.0,
+          "selective_accuracy": null,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 1.0,
+          "rounds": 1.0,
+          "ms": 49.0
+        },
+        "temporal": {
+          "n_answerable": 3,
+          "n_unanswerable": 0,
+          "accuracy": 0.0,
+          "answered": 0.0,
+          "selective_accuracy": null,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 1.0,
+          "rounds": 1.0,
+          "ms": 59.0
+        },
+        "unanswerable": {
+          "n_answerable": 0,
+          "n_unanswerable": 3,
+          "abstention_on_unanswerable": 1.0
+        }
+      }
+    },
+    "test": {
+      "full": {
+        "ALL": {
+          "n_answerable": 22,
+          "n_unanswerable": 5,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.0,
+          "rounds": 1.55,
+          "ms": 74.0,
+          "abstention_on_unanswerable": 1.0
+        },
+        "comparison": {
+          "n_answerable": 4,
+          "n_unanswerable": 0,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.0,
+          "rounds": 2.0,
+          "ms": 99.0
+        },
+        "contradiction": {
+          "n_answerable": 3,
+          "n_unanswerable": 0,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.0,
+          "rounds": 2.0,
+          "ms": 96.0
+        },
+        "numeric_exact": {
+          "n_answerable": 5,
+          "n_unanswerable": 0,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.0,
+          "rounds": 1.0,
+          "ms": 46.0
+        },
+        "numeric_natural": {
+          "n_answerable": 5,
+          "n_unanswerable": 0,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.0,
+          "rounds": 1.0,
+          "ms": 51.0
+        },
+        "temporal": {
+          "n_answerable": 5,
+          "n_unanswerable": 0,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.0,
+          "rounds": 2.0,
+          "ms": 94.0
+        },
+        "unanswerable": {
+          "n_answerable": 0,
+          "n_unanswerable": 5,
+          "abstention_on_unanswerable": 1.0
+        }
+      },
+      "single": {
+        "ALL": {
+          "n_answerable": 22,
+          "n_unanswerable": 5,
+          "accuracy": 0.318,
+          "answered": 0.318,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.682,
+          "rounds": 1.0,
+          "ms": 61.0,
+          "abstention_on_unanswerable": 1.0
+        },
+        "comparison": {
+          "n_answerable": 4,
+          "n_unanswerable": 0,
+          "accuracy": 0.0,
+          "answered": 0.0,
+          "selective_accuracy": null,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 1.0,
+          "rounds": 1.0,
+          "ms": 68.0
+        },
+        "contradiction": {
+          "n_answerable": 3,
+          "n_unanswerable": 0,
+          "accuracy": 0.333,
+          "answered": 0.333,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.667,
+          "rounds": 1.0,
+          "ms": 64.0
+        },
+        "numeric_exact": {
+          "n_answerable": 5,
+          "n_unanswerable": 0,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.0,
+          "rounds": 1.0,
+          "ms": 62.0
+        },
+        "numeric_natural": {
+          "n_answerable": 5,
+          "n_unanswerable": 0,
+          "accuracy": 0.2,
+          "answered": 0.2,
+          "selective_accuracy": 1.0,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 0.8,
+          "rounds": 1.0,
+          "ms": 53.0
+        },
+        "temporal": {
+          "n_answerable": 5,
+          "n_unanswerable": 0,
+          "accuracy": 0.0,
+          "answered": 0.0,
+          "selective_accuracy": null,
+          "wrong_answer_rate": 0.0,
+          "false_abstention": 1.0,
+          "rounds": 1.0,
+          "ms": 60.0
+        },
+        "unanswerable": {
+          "n_answerable": 0,
+          "n_unanswerable": 5,
+          "abstention_on_unanswerable": 1.0
+        }
+      }
+    }
+  },
+  "verifier": {
+    "all": {
+      "numeric-aware verifier": {
+        "accept_true": 1.0,
+        "reject_value": 1.0,
+        "reject_entity": 1.0,
+        "reject_period": 1.0,
+        "reject_metric": 1.0,
+        "reject_precision": 1.0,
+        "reject_recall": 1.0,
+        "reject_f1": 1.0
+      },
+      "number-in-context baseline": {
+        "accept_true": 1.0,
+        "reject_value": 1.0,
+        "reject_entity": 0.0,
+        "reject_period": 0.0,
+        "reject_metric": 0.0,
+        "reject_precision": 1.0,
+        "reject_recall": 0.25,
+        "reject_f1": 0.4
+      },
+      "fine-tuned NLI (best case)": {
+        "accept_true": 1.0,
+        "reject_value": 1.0,
+        "reject_entity": 1.0,
+        "reject_period": 1.0,
+        "reject_metric": 1.0,
+        "reject_precision": 1.0,
+        "reject_recall": 1.0,
+        "reject_f1": 1.0
+      }
+    },
+    "unseen_by_nli(META,TSLA)": {
+      "numeric-aware verifier": {
+        "accept_true": 1.0,
+        "reject_value": 1.0,
+        "reject_entity": 1.0,
+        "reject_period": 1.0,
+        "reject_metric": 1.0,
+        "reject_precision": 1.0,
+        "reject_recall": 1.0,
+        "reject_f1": 1.0
+      },
+      "number-in-context baseline": {
+        "accept_true": 1.0,
+        "reject_value": 1.0,
+        "reject_entity": 0.0,
+        "reject_period": 0.0,
+        "reject_metric": 0.0,
+        "reject_precision": 1.0,
+        "reject_recall": 0.25,
+        "reject_f1": 0.4
+      },
+      "fine-tuned NLI (best case)": {
+        "accept_true": 1.0,
+        "reject_value": 1.0,
+        "reject_entity": 1.0,
+        "reject_period": 1.0,
+        "reject_metric": 1.0,
+        "reject_precision": 1.0,
+        "reject_recall": 1.0,
+        "reject_f1": 1.0
+      }
+    }
+  },
+  "multi_evidence": {
+    "multi_queries": 19,
+    "answered_correctly": 19,
+    "use_2plus_distinct_chunks": 12,
+    "drop_one_fact_blocks_answer": "38/38"
+  }
+}

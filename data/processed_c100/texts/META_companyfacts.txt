@@ -1,0 +1,129 @@
+META RevenueFromContractWithCustomerExcludingAssessedTax was 36,455,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-25).
+META RevenueFromContractWithCustomerExcludingAssessedTax was 75,527,000,000 USD for the period 2024-01-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-01).
+META RevenueFromContractWithCustomerExcludingAssessedTax was 39,071,000,000 USD for the period 2024-04-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-01).
+META RevenueFromContractWithCustomerExcludingAssessedTax was 116,116,000,000 USD for the period 2024-01-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-31).
+META RevenueFromContractWithCustomerExcludingAssessedTax was 40,589,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-31).
+META RevenueFromContractWithCustomerExcludingAssessedTax was 164,501,000,000 USD for the period 2024-01-01 to 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+META RevenueFromContractWithCustomerExcludingAssessedTax was 42,314,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-05-01).
+META RevenueFromContractWithCustomerExcludingAssessedTax was 89,830,000,000 USD for the period 2025-01-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-31).
+META RevenueFromContractWithCustomerExcludingAssessedTax was 47,516,000,000 USD for the period 2025-04-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-31).
+META RevenueFromContractWithCustomerExcludingAssessedTax was 141,073,000,000 USD for the period 2025-01-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-30).
+META RevenueFromContractWithCustomerExcludingAssessedTax was 51,242,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-30).
+META RevenueFromContractWithCustomerExcludingAssessedTax was 200,966,000,000 USD for the period 2025-01-01 to 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+META RevenueFromContractWithCustomerExcludingAssessedTax was 56,311,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-30).
+META RevenueFromContractWithCustomerExcludingAssessedTax was 117,111,000,000 USD for the period 2026-01-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-30).
+META RevenueFromContractWithCustomerExcludingAssessedTax was 60,801,000,000 USD for the period 2026-04-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-30).
+META RevenueFromContractWithCustomerExcludingAssessedTax was 181,712,000,000 USD for the period 2026-01-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+META RevenueFromContractWithCustomerExcludingAssessedTax was 64,601,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+META OperatingIncomeLoss was 13,818,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-25).
+META OperatingIncomeLoss was 28,665,000,000 USD for the period 2024-01-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-01).
+META OperatingIncomeLoss was 14,847,000,000 USD for the period 2024-04-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-01).
+META OperatingIncomeLoss was 46,016,000,000 USD for the period 2024-01-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-31).
+META OperatingIncomeLoss was 17,350,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-31).
+META OperatingIncomeLoss was 69,380,000,000 USD for the period 2024-01-01 to 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+META OperatingIncomeLoss was 17,555,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-05-01).
+META OperatingIncomeLoss was 37,997,000,000 USD for the period 2025-01-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-31).
+META OperatingIncomeLoss was 20,441,000,000 USD for the period 2025-04-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-31).
+META OperatingIncomeLoss was 58,531,000,000 USD for the period 2025-01-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-30).
+META OperatingIncomeLoss was 20,535,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-30).
+META OperatingIncomeLoss was 83,276,000,000 USD for the period 2025-01-01 to 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+META OperatingIncomeLoss was 22,872,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-30).
+META OperatingIncomeLoss was 41,647,000,000 USD for the period 2026-01-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-30).
+META OperatingIncomeLoss was 18,775,000,000 USD for the period 2026-04-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-30).
+META OperatingIncomeLoss was 54,635,000,000 USD for the period 2026-01-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+META OperatingIncomeLoss was 12,988,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+META NetIncomeLoss was 12,369,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-25).
+META NetIncomeLoss was 25,834,000,000 USD for the period 2024-01-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-01).
+META NetIncomeLoss was 13,465,000,000 USD for the period 2024-04-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-01).
+META NetIncomeLoss was 41,522,000,000 USD for the period 2024-01-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-31).
+META NetIncomeLoss was 15,688,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-31).
+META NetIncomeLoss was 62,360,000,000 USD for the period 2024-01-01 to 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+META NetIncomeLoss was 16,644,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-05-01).
+META NetIncomeLoss was 34,981,000,000 USD for the period 2025-01-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-31).
+META NetIncomeLoss was 18,337,000,000 USD for the period 2025-04-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-31).
+META NetIncomeLoss was 37,690,000,000 USD for the period 2025-01-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-30).
+META NetIncomeLoss was 2,709,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-30).
+META NetIncomeLoss was 60,458,000,000 USD for the period 2025-01-01 to 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+META NetIncomeLoss was 26,773,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-30).
+META NetIncomeLoss was 42,621,000,000 USD for the period 2026-01-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-30).
+META NetIncomeLoss was 15,848,000,000 USD for the period 2026-04-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-30).
+META NetIncomeLoss was 52,481,000,000 USD for the period 2026-01-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+META NetIncomeLoss was 9,860,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+META EarningsPerShareDiluted was 4.71 USD/shares for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-25).
+META EarningsPerShareDiluted was 9.86 USD/shares for the period 2024-01-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-01).
+META EarningsPerShareDiluted was 5.16 USD/shares for the period 2024-04-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-01).
+META EarningsPerShareDiluted was 15.88 USD/shares for the period 2024-01-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-31).
+META EarningsPerShareDiluted was 6.03 USD/shares for the period 2024-07-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-31).
+META EarningsPerShareDiluted was 23.86 USD/shares for the period 2024-01-01 to 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+META EarningsPerShareDiluted was 6.43 USD/shares for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-05-01).
+META EarningsPerShareDiluted was 13.56 USD/shares for the period 2025-01-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-31).
+META EarningsPerShareDiluted was 7.14 USD/shares for the period 2025-04-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-31).
+META EarningsPerShareDiluted was 14.62 USD/shares for the period 2025-01-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-30).
+META EarningsPerShareDiluted was 1.05 USD/shares for the period 2025-07-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-30).
+META EarningsPerShareDiluted was 23.49 USD/shares for the period 2025-01-01 to 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+META EarningsPerShareDiluted was 10.44 USD/shares for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-30).
+META EarningsPerShareDiluted was 16.62 USD/shares for the period 2026-01-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-30).
+META EarningsPerShareDiluted was 6.18 USD/shares for the period 2026-04-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-30).
+META EarningsPerShareDiluted was 20.44 USD/shares for the period 2026-01-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+META EarningsPerShareDiluted was 3.83 USD/shares for the period 2026-07-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+META ResearchAndDevelopmentExpense was 9,978,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-25).
+META ResearchAndDevelopmentExpense was 20,515,000,000 USD for the period 2024-01-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-01).
+META ResearchAndDevelopmentExpense was 10,537,000,000 USD for the period 2024-04-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-01).
+META ResearchAndDevelopmentExpense was 31,693,000,000 USD for the period 2024-01-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-31).
+META ResearchAndDevelopmentExpense was 11,177,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-31).
+META ResearchAndDevelopmentExpense was 43,873,000,000 USD for the period 2024-01-01 to 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+META ResearchAndDevelopmentExpense was 12,150,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-05-01).
+META ResearchAndDevelopmentExpense was 25,092,000,000 USD for the period 2025-01-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-31).
+META ResearchAndDevelopmentExpense was 12,942,000,000 USD for the period 2025-04-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-31).
+META ResearchAndDevelopmentExpense was 40,237,000,000 USD for the period 2025-01-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-30).
+META ResearchAndDevelopmentExpense was 15,144,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-30).
+META ResearchAndDevelopmentExpense was 57,372,000,000 USD for the period 2025-01-01 to 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+META ResearchAndDevelopmentExpense was 17,699,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-30).
+META ResearchAndDevelopmentExpense was 39,354,000,000 USD for the period 2026-01-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-30).
+META ResearchAndDevelopmentExpense was 21,656,000,000 USD for the period 2026-04-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-30).
+META ResearchAndDevelopmentExpense was 59,409,000,000 USD for the period 2026-01-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+META ResearchAndDevelopmentExpense was 20,054,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+META Assets was 222,844,000,000 USD as of 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-25).
+META Assets was 230,238,000,000 USD as of 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-01).
+META Assets was 256,408,000,000 USD as of 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-31).
+META Assets was 276,054,000,000 USD as of 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+META Assets was 280,213,000,000 USD as of 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-05-01).
+META Assets was 294,744,000,000 USD as of 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-31).
+META Assets was 303,844,000,000 USD as of 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-30).
+META Assets was 366,021,000,000 USD as of 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+META Assets was 395,250,000,000 USD as of 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-30).
+META Assets was 449,956,000,000 USD as of 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-30).
+META Assets was 478,836,000,000 USD as of 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+META Liabilities was 73,315,000,000 USD as of 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-25).
+META Liabilities was 73,475,000,000 USD as of 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-01).
+META Liabilities was 91,879,000,000 USD as of 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-31).
+META Liabilities was 93,417,000,000 USD as of 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+META Liabilities was 95,184,000,000 USD as of 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-05-01).
+META Liabilities was 99,674,000,000 USD as of 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-31).
+META Liabilities was 109,778,000,000 USD as of 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-30).
+META Liabilities was 148,778,000,000 USD as of 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+META Liabilities was 151,569,000,000 USD as of 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-30).
+META Liabilities was 188,735,000,000 USD as of 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-30).
+META Liabilities was 206,450,000,000 USD as of 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+META StockholdersEquity was 149,529,000,000 USD as of 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-25).
+META StockholdersEquity was 156,763,000,000 USD as of 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-01).
+META StockholdersEquity was 164,529,000,000 USD as of 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-31).
+META StockholdersEquity was 182,637,000,000 USD as of 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+META StockholdersEquity was 185,029,000,000 USD as of 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-05-01).
+META StockholdersEquity was 195,070,000,000 USD as of 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-31).
+META StockholdersEquity was 194,066,000,000 USD as of 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-30).
+META StockholdersEquity was 217,243,000,000 USD as of 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+META StockholdersEquity was 243,681,000,000 USD as of 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-30).
+META StockholdersEquity was 261,221,000,000 USD as of 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-30).
+META StockholdersEquity was 272,386,000,000 USD as of 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).
+META CashAndCashEquivalentsAtCarryingValue was 32,307,000,000 USD as of 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-04-25).
+META CashAndCashEquivalentsAtCarryingValue was 32,045,000,000 USD as of 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-01).
+META CashAndCashEquivalentsAtCarryingValue was 43,852,000,000 USD as of 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-10-31).
+META CashAndCashEquivalentsAtCarryingValue was 43,889,000,000 USD as of 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-01-30).
+META CashAndCashEquivalentsAtCarryingValue was 28,750,000,000 USD as of 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-05-01).
+META CashAndCashEquivalentsAtCarryingValue was 12,005,000,000 USD as of 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-07-31).
+META CashAndCashEquivalentsAtCarryingValue was 10,187,000,000 USD as of 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-30).
+META CashAndCashEquivalentsAtCarryingValue was 35,873,000,000 USD as of 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-01-29).
+META CashAndCashEquivalentsAtCarryingValue was 23,426,000,000 USD as of 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-30).
+META CashAndCashEquivalentsAtCarryingValue was 15,462,000,000 USD as of 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-30).
+META CashAndCashEquivalentsAtCarryingValue was 11,222,000,000 USD as of 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-22).

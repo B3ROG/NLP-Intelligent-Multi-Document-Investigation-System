@@ -1,0 +1,93 @@
+﻿qid,type,split,strategy,first_rel_rank,all_hops@10,router,query
+q001,comparison,test,dense,8,0.0,,Compare how Apple and Microsoft describe risks from supply chain or supplier concentration.
+q002,comparison,dev,dense,1,0.0,,How do Amazon and Microsoft each describe competition in cloud computing?
+q003,comparison,test,dense,,0.0,,"Which company reported higher cash and cash equivalents as of December 31, 2025: Amazon or Microsoft?"
+q004,comparison,test,dense,,0.0,,"Which company reported higher cash and cash equivalents as of March 31, 2026: Amazon or Meta?"
+q005,comparison,dev,dense,10,0.0,,"Which company reported higher operating income for the nine months ended September 30, 2025: Meta or Tesla?"
+q006,comparison,test,dense,4,0.0,,"Which company reported higher operating income for the six months ended June 30, 2024: Meta or Tesla?"
+q007,comparison,dev,dense,1,0.0,,"Which company reported higher revenue for the six months ended June 30, 2026: Amazon or Meta?"
+q008,comparison,test,dense,10,0.0,,"Which company reported higher revenue for the three months ended September 30, 2026: Meta or Tesla?"
+q009,contradiction,dev,dense,10,1.0,,"Is Apple's gross profit for the three months ended June 27, 2026 the same as for the nine months ended June 27, 2026? Do the figures contradict each other?"
+q010,contradiction,dev,dense,,0.0,,"Is Apple's net income for the three months ended March 30, 2024 the same as for the six months ended March 30, 2024? Do the figures contradict each other?"
+q011,contradiction,test,dense,,0.0,,"Is Microsoft's gross profit for the three months ended December 31, 2025 the same as for the six months ended December 31, 2025? Do the figures contradict each other?"
+q012,contradiction,test,dense,1,1.0,,"Is Microsoft's revenue for the three months ended December 31, 2024 the same as for the six months ended December 31, 2024? Do the figures contradict each other?"
+q013,contradiction,test,dense,1,1.0,,"Is NVIDIA's operating income for the three months ended October 25, 2026 the same as for the nine months ended October 25, 2026? Do the figures contradict each other?"
+q014,multihop,test,dense,9,0.0,,Did NVIDIA's latest 10-Q report higher research and development expense than its previous 10-Q?
+q015,multihop,dev,dense,,0.0,,How did Meta's reported capital expenditures in its latest 10-K compare with its latest 10-Q?
+q016,numeric_exact,test,dense,1,1.0,,AAPL GrossProfit 2024-12-29 to 2025-03-29
+q017,numeric_exact,test,dense,1,1.0,,AAPL OperatingIncomeLoss 2024-03-31 to 2024-06-29
+q018,numeric_exact,test,dense,1,1.0,,AAPL ResearchAndDevelopmentExpense 2025-03-30 to 2025-06-28
+q019,numeric_exact,test,dense,3,1.0,,META OperatingIncomeLoss 2024-01-01 to 2024-09-30
+q020,numeric_exact,dev,dense,2,1.0,,META ResearchAndDevelopmentExpense 2025-01-01 to 2025-03-31
+q021,numeric_exact,dev,dense,2,1.0,,MSFT NetIncomeLoss 2026-01-01 to 2026-03-31
+q022,numeric_exact,test,dense,2,1.0,,NVDA OperatingIncomeLoss 2024-01-29 to 2024-10-27
+q023,numeric_exact,dev,dense,1,1.0,,TSLA GrossProfit 2024-01-01 to 2024-09-30
+q024,numeric_natural,test,dense,,0.0,,"What was Amazon's operating income for the six months ended June 30, 2024?"
+q025,numeric_natural,dev,dense,4,1.0,,"What was Amazon's operating income for the three months ended March 31, 2026?"
+q026,numeric_natural,test,dense,,0.0,,"What was Amazon's revenue for the three months ended June 30, 2024?"
+q027,numeric_natural,test,dense,2,1.0,,"What was Meta's cash and cash equivalents as of September 30, 2025?"
+q028,numeric_natural,dev,dense,2,1.0,,"What was Microsoft's revenue for the twelve months ended June 30, 2026?"
+q029,numeric_natural,dev,dense,1,1.0,,"What was NVIDIA's total revenue for the three months ended July 26, 2026?"
+q030,numeric_natural,test,dense,5,1.0,,"What was Tesla's gross profit for the three months ended September 30, 2025?"
+q031,numeric_natural,test,dense,1,1.0,,"What was Tesla's total revenue for the six months ended June 30, 2026?"
+q032,semantic,test,dense,,0.0,,How does Meta describe the main drivers of its capital expenditures?
+q033,semantic,dev,dense,,0.0,,What does Microsoft say about the growth drivers of its cloud business in its latest 10-K?
+q034,semantic,test,dense,,0.0,,What export-control or regulatory risks does NVIDIA describe for its data center products?
+q035,semantic,dev,dense,5,1.0,,What factors does Amazon cite for changes in AWS operating income?
+q036,semantic,test,dense,,0.0,,What reasons did Tesla give for the change in its automotive gross margin in 2025?
+q037,semantic,test,dense,,0.0,,Which products or services drove the change in Apple's net sales in its latest 10-K?
+q038,temporal,test,dense,3,1.0,,"Did Amazon's operating income increase or decrease for the six months ended June 30, 2026 compared with the six months ended June 30, 2025?"
+q039,temporal,dev,dense,3,1.0,,"Did Amazon's operating income increase or decrease for the three months ended March 31, 2026 compared with the three months ended March 31, 2025?"
+q040,temporal,test,dense,1,1.0,,"Did Apple's revenue increase or decrease for the three months ended June 27, 2026 compared with the three months ended June 28, 2025?"
+q041,temporal,test,dense,3,1.0,,"Did Meta's net income increase or decrease for the six months ended June 30, 2025 compared with the six months ended June 30, 2024?"
+q042,temporal,dev,dense,,0.0,,"Did Microsoft's gross profit increase or decrease for the three months ended March 31, 2026 compared with the three months ended March 31, 2025?"
+q043,temporal,dev,dense,,0.0,,"Did Microsoft's gross profit increase or decrease for the three months ended September 30, 2025 compared with the three months ended September 30, 2024?"
+q044,temporal,test,dense,1,1.0,,"Did NVIDIA's total revenue increase or decrease for the nine months ended October 25, 2026 compared with the nine months ended October 26, 2025?"
+q045,temporal,test,dense,,0.0,,"Did Tesla's net income increase or decrease for the nine months ended September 30, 2026 compared with the nine months ended September 30, 2025?"
+q046,temporal,test,dense,5,1.0,,How did Apple's quarterly net sales in its latest 10-Q compare with the same quarter a year earlier?
+q001,comparison,test,auto,4,0.0,natural-language question -> semantic-heavy,Compare how Apple and Microsoft describe risks from supply chain or supplier concentration.
+q002,comparison,dev,auto,2,0.0,natural-language question -> semantic-heavy,How do Amazon and Microsoft each describe competition in cloud computing?
+q003,comparison,test,auto,,0.0,natural-language question -> semantic-heavy,"Which company reported higher cash and cash equivalents as of December 31, 2025: Amazon or Microsoft?"
+q004,comparison,test,auto,6,0.0,natural-language question -> semantic-heavy,"Which company reported higher cash and cash equivalents as of March 31, 2026: Amazon or Meta?"
+q005,comparison,dev,auto,1,0.0,natural-language question -> semantic-heavy,"Which company reported higher operating income for the nine months ended September 30, 2025: Meta or Tesla?"
+q006,comparison,test,auto,1,0.0,natural-language question -> semantic-heavy,"Which company reported higher operating income for the six months ended June 30, 2024: Meta or Tesla?"
+q007,comparison,dev,auto,3,0.0,natural-language question -> semantic-heavy,"Which company reported higher revenue for the six months ended June 30, 2026: Amazon or Meta?"
+q008,comparison,test,auto,8,0.0,natural-language question -> semantic-heavy,"Which company reported higher revenue for the three months ended September 30, 2026: Meta or Tesla?"
+q009,contradiction,dev,auto,4,1.0,natural-language question -> semantic-heavy,"Is Apple's gross profit for the three months ended June 27, 2026 the same as for the nine months ended June 27, 2026? Do the figures contradict each other?"
+q010,contradiction,dev,auto,,0.0,natural-language question -> semantic-heavy,"Is Apple's net income for the three months ended March 30, 2024 the same as for the six months ended March 30, 2024? Do the figures contradict each other?"
+q011,contradiction,test,auto,,0.0,natural-language question -> semantic-heavy,"Is Microsoft's gross profit for the three months ended December 31, 2025 the same as for the six months ended December 31, 2025? Do the figures contradict each other?"
+q012,contradiction,test,auto,1,1.0,natural-language question -> semantic-heavy,"Is Microsoft's revenue for the three months ended December 31, 2024 the same as for the six months ended December 31, 2024? Do the figures contradict each other?"
+q013,contradiction,test,auto,2,1.0,natural-language question -> semantic-heavy,"Is NVIDIA's operating income for the three months ended October 25, 2026 the same as for the nine months ended October 25, 2026? Do the figures contradict each other?"
+q014,multihop,test,auto,6,0.0,mixed signals -> balanced,Did NVIDIA's latest 10-Q report higher research and development expense than its previous 10-Q?
+q015,multihop,dev,auto,,0.0,mixed signals -> balanced,How did Meta's reported capital expenditures in its latest 10-K compare with its latest 10-Q?
+q016,numeric_exact,test,auto,1,1.0,exact terms/numbers -> lexical-heavy,AAPL GrossProfit 2024-12-29 to 2025-03-29
+q017,numeric_exact,test,auto,1,1.0,exact terms/numbers -> lexical-heavy,AAPL OperatingIncomeLoss 2024-03-31 to 2024-06-29
+q018,numeric_exact,test,auto,1,1.0,exact terms/numbers -> lexical-heavy,AAPL ResearchAndDevelopmentExpense 2025-03-30 to 2025-06-28
+q019,numeric_exact,test,auto,1,1.0,exact terms/numbers -> lexical-heavy,META OperatingIncomeLoss 2024-01-01 to 2024-09-30
+q020,numeric_exact,dev,auto,2,1.0,exact terms/numbers -> lexical-heavy,META ResearchAndDevelopmentExpense 2025-01-01 to 2025-03-31
+q021,numeric_exact,dev,auto,1,1.0,exact terms/numbers -> lexical-heavy,MSFT NetIncomeLoss 2026-01-01 to 2026-03-31
+q022,numeric_exact,test,auto,1,1.0,exact terms/numbers -> lexical-heavy,NVDA OperatingIncomeLoss 2024-01-29 to 2024-10-27
+q023,numeric_exact,dev,auto,1,1.0,exact terms/numbers -> lexical-heavy,TSLA GrossProfit 2024-01-01 to 2024-09-30
+q024,numeric_natural,test,auto,,0.0,natural-language question -> semantic-heavy,"What was Amazon's operating income for the six months ended June 30, 2024?"
+q025,numeric_natural,dev,auto,1,1.0,natural-language question -> semantic-heavy,"What was Amazon's operating income for the three months ended March 31, 2026?"
+q026,numeric_natural,test,auto,,0.0,natural-language question -> semantic-heavy,"What was Amazon's revenue for the three months ended June 30, 2024?"
+q027,numeric_natural,test,auto,2,1.0,natural-language question -> semantic-heavy,"What was Meta's cash and cash equivalents as of September 30, 2025?"
+q028,numeric_natural,dev,auto,1,1.0,natural-language question -> semantic-heavy,"What was Microsoft's revenue for the twelve months ended June 30, 2026?"
+q029,numeric_natural,dev,auto,2,1.0,natural-language question -> semantic-heavy,"What was NVIDIA's total revenue for the three months ended July 26, 2026?"
+q030,numeric_natural,test,auto,,0.0,natural-language question -> semantic-heavy,"What was Tesla's gross profit for the three months ended September 30, 2025?"
+q031,numeric_natural,test,auto,2,1.0,natural-language question -> semantic-heavy,"What was Tesla's total revenue for the six months ended June 30, 2026?"
+q032,semantic,test,auto,,0.0,natural-language question -> semantic-heavy,How does Meta describe the main drivers of its capital expenditures?
+q033,semantic,dev,auto,,0.0,mixed signals -> balanced,What does Microsoft say about the growth drivers of its cloud business in its latest 10-K?
+q034,semantic,test,auto,,0.0,natural-language question -> semantic-heavy,What export-control or regulatory risks does NVIDIA describe for its data center products?
+q035,semantic,dev,auto,2,1.0,natural-language question -> semantic-heavy,What factors does Amazon cite for changes in AWS operating income?
+q036,semantic,test,auto,4,1.0,natural-language question -> semantic-heavy,What reasons did Tesla give for the change in its automotive gross margin in 2025?
+q037,semantic,test,auto,2,1.0,mixed signals -> balanced,Which products or services drove the change in Apple's net sales in its latest 10-K?
+q038,temporal,test,auto,2,1.0,natural-language question -> semantic-heavy,"Did Amazon's operating income increase or decrease for the six months ended June 30, 2026 compared with the six months ended June 30, 2025?"
+q039,temporal,dev,auto,1,1.0,natural-language question -> semantic-heavy,"Did Amazon's operating income increase or decrease for the three months ended March 31, 2026 compared with the three months ended March 31, 2025?"
+q040,temporal,test,auto,1,1.0,natural-language question -> semantic-heavy,"Did Apple's revenue increase or decrease for the three months ended June 27, 2026 compared with the three months ended June 28, 2025?"
+q041,temporal,test,auto,1,1.0,natural-language question -> semantic-heavy,"Did Meta's net income increase or decrease for the six months ended June 30, 2025 compared with the six months ended June 30, 2024?"
+q042,temporal,dev,auto,,0.0,natural-language question -> semantic-heavy,"Did Microsoft's gross profit increase or decrease for the three months ended March 31, 2026 compared with the three months ended March 31, 2025?"
+q043,temporal,dev,auto,,0.0,natural-language question -> semantic-heavy,"Did Microsoft's gross profit increase or decrease for the three months ended September 30, 2025 compared with the three months ended September 30, 2024?"
+q044,temporal,test,auto,2,1.0,natural-language question -> semantic-heavy,"Did NVIDIA's total revenue increase or decrease for the nine months ended October 25, 2026 compared with the nine months ended October 26, 2025?"
+q045,temporal,test,auto,,0.0,natural-language question -> semantic-heavy,"Did Tesla's net income increase or decrease for the nine months ended September 30, 2026 compared with the nine months ended September 30, 2025?"
+q046,temporal,test,auto,1,1.0,mixed signals -> balanced,How did Apple's quarterly net sales in its latest 10-Q compare with the same quarter a year earlier?

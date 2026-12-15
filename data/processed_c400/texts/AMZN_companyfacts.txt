@@ -1,0 +1,110 @@
+AMZN RevenueFromContractWithCustomerExcludingAssessedTax was 143,313,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-05-01).
+AMZN RevenueFromContractWithCustomerExcludingAssessedTax was 291,290,000,000 USD for the period 2024-01-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-02).
+AMZN RevenueFromContractWithCustomerExcludingAssessedTax was 147,977,000,000 USD for the period 2024-04-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-02).
+AMZN RevenueFromContractWithCustomerExcludingAssessedTax was 450,167,000,000 USD for the period 2024-01-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-11-01).
+AMZN RevenueFromContractWithCustomerExcludingAssessedTax was 158,877,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-11-01).
+AMZN RevenueFromContractWithCustomerExcludingAssessedTax was 637,959,000,000 USD for the period 2024-01-01 to 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-02-07).
+AMZN RevenueFromContractWithCustomerExcludingAssessedTax was 155,667,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-05-02).
+AMZN RevenueFromContractWithCustomerExcludingAssessedTax was 323,369,000,000 USD for the period 2025-01-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-08-01).
+AMZN RevenueFromContractWithCustomerExcludingAssessedTax was 167,702,000,000 USD for the period 2025-04-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-08-01).
+AMZN RevenueFromContractWithCustomerExcludingAssessedTax was 503,538,000,000 USD for the period 2025-01-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-31).
+AMZN RevenueFromContractWithCustomerExcludingAssessedTax was 180,169,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-31).
+AMZN RevenueFromContractWithCustomerExcludingAssessedTax was 716,924,000,000 USD for the period 2025-01-01 to 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-02-06).
+AMZN RevenueFromContractWithCustomerExcludingAssessedTax was 181,519,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-30).
+AMZN RevenueFromContractWithCustomerExcludingAssessedTax was 382,125,000,000 USD for the period 2026-01-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-31).
+AMZN RevenueFromContractWithCustomerExcludingAssessedTax was 200,606,000,000 USD for the period 2026-04-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-31).
+AMZN RevenueFromContractWithCustomerExcludingAssessedTax was 584,069,000,000 USD for the period 2026-01-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-30).
+AMZN RevenueFromContractWithCustomerExcludingAssessedTax was 201,944,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-30).
+AMZN OperatingIncomeLoss was 15,307,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-05-01).
+AMZN OperatingIncomeLoss was 29,979,000,000 USD for the period 2024-01-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-02).
+AMZN OperatingIncomeLoss was 14,672,000,000 USD for the period 2024-04-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-02).
+AMZN OperatingIncomeLoss was 47,390,000,000 USD for the period 2024-01-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-11-01).
+AMZN OperatingIncomeLoss was 17,411,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-11-01).
+AMZN OperatingIncomeLoss was 68,593,000,000 USD for the period 2024-01-01 to 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-02-07).
+AMZN OperatingIncomeLoss was 18,405,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-05-02).
+AMZN OperatingIncomeLoss was 37,576,000,000 USD for the period 2025-01-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-08-01).
+AMZN OperatingIncomeLoss was 19,171,000,000 USD for the period 2025-04-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-08-01).
+AMZN OperatingIncomeLoss was 54,998,000,000 USD for the period 2025-01-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-31).
+AMZN OperatingIncomeLoss was 17,422,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-31).
+AMZN OperatingIncomeLoss was 79,975,000,000 USD for the period 2025-01-01 to 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-02-06).
+AMZN OperatingIncomeLoss was 23,852,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-30).
+AMZN OperatingIncomeLoss was 51,313,000,000 USD for the period 2026-01-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-31).
+AMZN OperatingIncomeLoss was 27,461,000,000 USD for the period 2026-04-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-31).
+AMZN OperatingIncomeLoss was 79,389,000,000 USD for the period 2026-01-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-30).
+AMZN OperatingIncomeLoss was 28,076,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-30).
+AMZN NetIncomeLoss was 37,684,000,000 USD for the period 2023-04-01 to 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-05-01).
+AMZN NetIncomeLoss was 10,431,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-05-01).
+AMZN NetIncomeLoss was 44,419,000,000 USD for the period 2023-07-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-02).
+AMZN NetIncomeLoss was 23,916,000,000 USD for the period 2024-01-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-02).
+AMZN NetIncomeLoss was 13,485,000,000 USD for the period 2024-04-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-02).
+AMZN NetIncomeLoss was 49,868,000,000 USD for the period 2023-10-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-11-01).
+AMZN NetIncomeLoss was 39,244,000,000 USD for the period 2024-01-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-11-01).
+AMZN NetIncomeLoss was 15,328,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-11-01).
+AMZN NetIncomeLoss was 59,248,000,000 USD for the period 2024-01-01 to 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-02-07).
+AMZN NetIncomeLoss was 65,944,000,000 USD for the period 2024-04-01 to 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-05-02).
+AMZN NetIncomeLoss was 17,127,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-05-02).
+AMZN NetIncomeLoss was 70,623,000,000 USD for the period 2024-07-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-08-01).
+AMZN NetIncomeLoss was 35,291,000,000 USD for the period 2025-01-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-08-01).
+AMZN NetIncomeLoss was 18,164,000,000 USD for the period 2025-04-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-08-01).
+AMZN NetIncomeLoss was 76,482,000,000 USD for the period 2024-10-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-31).
+AMZN NetIncomeLoss was 56,478,000,000 USD for the period 2025-01-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-31).
+AMZN NetIncomeLoss was 21,187,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-31).
+AMZN NetIncomeLoss was 77,670,000,000 USD for the period 2025-01-01 to 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-02-06).
+AMZN NetIncomeLoss was 90,798,000,000 USD for the period 2025-04-01 to 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-30).
+AMZN NetIncomeLoss was 30,255,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-30).
+AMZN NetIncomeLoss was 135,281,000,000 USD for the period 2025-07-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-31).
+AMZN NetIncomeLoss was 92,902,000,000 USD for the period 2026-01-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-31).
+AMZN NetIncomeLoss was 62,647,000,000 USD for the period 2026-04-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-31).
+AMZN NetIncomeLoss was 134,779,000,000 USD for the period 2025-10-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-30).
+AMZN NetIncomeLoss was 113,587,000,000 USD for the period 2026-01-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-30).
+AMZN NetIncomeLoss was 20,685,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-30).
+AMZN EarningsPerShareDiluted was 0.98 USD/shares for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-05-01).
+AMZN EarningsPerShareDiluted was 2.24 USD/shares for the period 2024-01-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-02).
+AMZN EarningsPerShareDiluted was 1.26 USD/shares for the period 2024-04-01 to 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-02).
+AMZN EarningsPerShareDiluted was 3.67 USD/shares for the period 2024-01-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-11-01).
+AMZN EarningsPerShareDiluted was 1.43 USD/shares for the period 2024-07-01 to 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-11-01).
+AMZN EarningsPerShareDiluted was 5.53 USD/shares for the period 2024-01-01 to 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-02-07).
+AMZN EarningsPerShareDiluted was 1.59 USD/shares for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-05-02).
+AMZN EarningsPerShareDiluted was 3.27 USD/shares for the period 2025-01-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-08-01).
+AMZN EarningsPerShareDiluted was 1.68 USD/shares for the period 2025-04-01 to 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-08-01).
+AMZN EarningsPerShareDiluted was 5.22 USD/shares for the period 2025-01-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-31).
+AMZN EarningsPerShareDiluted was 1.95 USD/shares for the period 2025-07-01 to 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-31).
+AMZN EarningsPerShareDiluted was 7.17 USD/shares for the period 2025-01-01 to 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-02-06).
+AMZN EarningsPerShareDiluted was 2.78 USD/shares for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-30).
+AMZN EarningsPerShareDiluted was 8.53 USD/shares for the period 2026-01-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-31).
+AMZN EarningsPerShareDiluted was 5.75 USD/shares for the period 2026-04-01 to 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-31).
+AMZN EarningsPerShareDiluted was 10.42 USD/shares for the period 2026-01-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-30).
+AMZN EarningsPerShareDiluted was 1.89 USD/shares for the period 2026-07-01 to 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-30).
+AMZN Assets was 530,969,000,000 USD as of 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-05-01).
+AMZN Assets was 554,818,000,000 USD as of 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-02).
+AMZN Assets was 584,626,000,000 USD as of 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-11-01).
+AMZN Assets was 624,894,000,000 USD as of 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-02-07).
+AMZN Assets was 643,256,000,000 USD as of 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-05-02).
+AMZN Assets was 682,170,000,000 USD as of 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-08-01).
+AMZN Assets was 727,921,000,000 USD as of 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-31).
+AMZN Assets was 818,042,000,000 USD as of 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-02-06).
+AMZN Assets was 916,630,000,000 USD as of 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-30).
+AMZN Assets was 1,095,689,000,000 USD as of 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-31).
+AMZN Assets was 1,243,390,000,000 USD as of 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-30).
+AMZN StockholdersEquity was 216,661,000,000 USD as of 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-05-01).
+AMZN StockholdersEquity was 236,447,000,000 USD as of 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-02).
+AMZN StockholdersEquity was 259,151,000,000 USD as of 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-11-01).
+AMZN StockholdersEquity was 285,970,000,000 USD as of 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-02-07).
+AMZN StockholdersEquity was 305,867,000,000 USD as of 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-05-02).
+AMZN StockholdersEquity was 333,775,000,000 USD as of 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-08-01).
+AMZN StockholdersEquity was 369,631,000,000 USD as of 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-31).
+AMZN StockholdersEquity was 411,065,000,000 USD as of 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-02-06).
+AMZN StockholdersEquity was 441,914,000,000 USD as of 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-30).
+AMZN StockholdersEquity was 551,620,000,000 USD as of 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-31).
+AMZN StockholdersEquity was 613,601,000,000 USD as of 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-30).
+AMZN CashAndCashEquivalentsAtCarryingValue was 72,852,000,000 USD as of 2024-03-31 (fiscal year 2024 Q1, reported in Form 10-Q filed 2024-05-01).
+AMZN CashAndCashEquivalentsAtCarryingValue was 71,178,000,000 USD as of 2024-06-30 (fiscal year 2024 Q2, reported in Form 10-Q filed 2024-08-02).
+AMZN CashAndCashEquivalentsAtCarryingValue was 75,091,000,000 USD as of 2024-09-30 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-11-01).
+AMZN CashAndCashEquivalentsAtCarryingValue was 78,779,000,000 USD as of 2024-12-31 (fiscal year 2024 FY, reported in Form 10-K filed 2025-02-07).
+AMZN CashAndCashEquivalentsAtCarryingValue was 66,207,000,000 USD as of 2025-03-31 (fiscal year 2025 Q1, reported in Form 10-Q filed 2025-05-02).
+AMZN CashAndCashEquivalentsAtCarryingValue was 57,741,000,000 USD as of 2025-06-30 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-08-01).
+AMZN CashAndCashEquivalentsAtCarryingValue was 66,922,000,000 USD as of 2025-09-30 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-10-31).
+AMZN CashAndCashEquivalentsAtCarryingValue was 86,810,000,000 USD as of 2025-12-31 (fiscal year 2025 FY, reported in Form 10-K filed 2026-02-06).
+AMZN CashAndCashEquivalentsAtCarryingValue was 101,816,000,000 USD as of 2026-03-31 (fiscal year 2026 Q1, reported in Form 10-Q filed 2026-04-30).
+AMZN CashAndCashEquivalentsAtCarryingValue was 78,213,000,000 USD as of 2026-06-30 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-07-31).
+AMZN CashAndCashEquivalentsAtCarryingValue was 55,783,000,000 USD as of 2026-09-30 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-10-30).
