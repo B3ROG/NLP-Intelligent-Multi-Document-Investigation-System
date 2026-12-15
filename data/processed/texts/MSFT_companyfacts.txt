@@ -1,0 +1,140 @@
+MSFT RevenueFromContractWithCustomerExcludingAssessedTax was 180,395,000,000 USD for the period 2023-07-01 to 2024-03-31 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-04-25).
+MSFT RevenueFromContractWithCustomerExcludingAssessedTax was 61,858,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-04-25).
+MSFT RevenueFromContractWithCustomerExcludingAssessedTax was 245,122,000,000 USD for the period 2023-07-01 to 2024-06-30 (fiscal year 2024 FY, reported in Form 10-K filed 2024-07-30).
+MSFT RevenueFromContractWithCustomerExcludingAssessedTax was 65,585,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-10-30).
+MSFT RevenueFromContractWithCustomerExcludingAssessedTax was 135,217,000,000 USD for the period 2024-07-01 to 2024-12-31 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-01-29).
+MSFT RevenueFromContractWithCustomerExcludingAssessedTax was 69,632,000,000 USD for the period 2024-10-01 to 2024-12-31 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-01-29).
+MSFT RevenueFromContractWithCustomerExcludingAssessedTax was 205,283,000,000 USD for the period 2024-07-01 to 2025-03-31 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-04-30).
+MSFT RevenueFromContractWithCustomerExcludingAssessedTax was 70,066,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-04-30).
+MSFT RevenueFromContractWithCustomerExcludingAssessedTax was 281,724,000,000 USD for the period 2024-07-01 to 2025-06-30 (fiscal year 2025 FY, reported in Form 10-K filed 2025-07-30).
+MSFT RevenueFromContractWithCustomerExcludingAssessedTax was 77,673,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-10-29).
+MSFT RevenueFromContractWithCustomerExcludingAssessedTax was 158,946,000,000 USD for the period 2025-07-01 to 2025-12-31 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-01-28).
+MSFT RevenueFromContractWithCustomerExcludingAssessedTax was 81,273,000,000 USD for the period 2025-10-01 to 2025-12-31 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-01-28).
+MSFT RevenueFromContractWithCustomerExcludingAssessedTax was 241,832,000,000 USD for the period 2025-07-01 to 2026-03-31 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-04-29).
+MSFT RevenueFromContractWithCustomerExcludingAssessedTax was 82,886,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-04-29).
+MSFT RevenueFromContractWithCustomerExcludingAssessedTax was 331,839,000,000 USD for the period 2025-07-01 to 2026-06-30 (fiscal year 2026 FY, reported in Form 10-K filed 2026-07-29).
+MSFT RevenueFromContractWithCustomerExcludingAssessedTax was 92,279,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-10-28).
+MSFT GrossProfit was 125,965,000,000 USD for the period 2023-07-01 to 2024-03-31 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-04-25).
+MSFT GrossProfit was 43,353,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-04-25).
+MSFT GrossProfit was 171,008,000,000 USD for the period 2023-07-01 to 2024-06-30 (fiscal year 2024 FY, reported in Form 10-K filed 2024-07-30).
+MSFT GrossProfit was 45,486,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-10-30).
+MSFT GrossProfit was 93,319,000,000 USD for the period 2024-07-01 to 2024-12-31 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-01-29).
+MSFT GrossProfit was 47,833,000,000 USD for the period 2024-10-01 to 2024-12-31 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-01-29).
+MSFT GrossProfit was 141,466,000,000 USD for the period 2024-07-01 to 2025-03-31 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-04-30).
+MSFT GrossProfit was 48,147,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-04-30).
+MSFT GrossProfit was 193,893,000,000 USD for the period 2024-07-01 to 2025-06-30 (fiscal year 2025 FY, reported in Form 10-K filed 2025-07-30).
+MSFT GrossProfit was 53,630,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-10-29).
+MSFT GrossProfit was 108,925,000,000 USD for the period 2025-07-01 to 2025-12-31 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-01-28).
+MSFT GrossProfit was 55,295,000,000 USD for the period 2025-10-01 to 2025-12-31 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-01-28).
+MSFT GrossProfit was 164,983,000,000 USD for the period 2025-07-01 to 2026-03-31 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-04-29).
+MSFT GrossProfit was 56,058,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-04-29).
+MSFT GrossProfit was 225,465,000,000 USD for the period 2025-07-01 to 2026-06-30 (fiscal year 2026 FY, reported in Form 10-K filed 2026-07-29).
+MSFT GrossProfit was 62,559,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-10-28).
+MSFT OperatingIncomeLoss was 81,508,000,000 USD for the period 2023-07-01 to 2024-03-31 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-04-25).
+MSFT OperatingIncomeLoss was 27,581,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-04-25).
+MSFT OperatingIncomeLoss was 109,433,000,000 USD for the period 2023-07-01 to 2024-06-30 (fiscal year 2024 FY, reported in Form 10-K filed 2024-07-30).
+MSFT OperatingIncomeLoss was 30,552,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-10-30).
+MSFT OperatingIncomeLoss was 62,205,000,000 USD for the period 2024-07-01 to 2024-12-31 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-01-29).
+MSFT OperatingIncomeLoss was 31,653,000,000 USD for the period 2024-10-01 to 2024-12-31 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-01-29).
+MSFT OperatingIncomeLoss was 94,205,000,000 USD for the period 2024-07-01 to 2025-03-31 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-04-30).
+MSFT OperatingIncomeLoss was 32,000,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-04-30).
+MSFT OperatingIncomeLoss was 128,528,000,000 USD for the period 2024-07-01 to 2025-06-30 (fiscal year 2025 FY, reported in Form 10-K filed 2025-07-30).
+MSFT OperatingIncomeLoss was 37,961,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-10-29).
+MSFT OperatingIncomeLoss was 76,236,000,000 USD for the period 2025-07-01 to 2025-12-31 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-01-28).
+MSFT OperatingIncomeLoss was 38,275,000,000 USD for the period 2025-10-01 to 2025-12-31 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-01-28).
+MSFT OperatingIncomeLoss was 114,634,000,000 USD for the period 2025-07-01 to 2026-03-31 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-04-29).
+MSFT OperatingIncomeLoss was 38,398,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-04-29).
+MSFT OperatingIncomeLoss was 155,237,000,000 USD for the period 2025-07-01 to 2026-06-30 (fiscal year 2026 FY, reported in Form 10-K filed 2026-07-29).
+MSFT OperatingIncomeLoss was 45,915,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-10-28).
+MSFT NetIncomeLoss was 66,100,000,000 USD for the period 2023-07-01 to 2024-03-31 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-04-25).
+MSFT NetIncomeLoss was 21,939,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-04-25).
+MSFT NetIncomeLoss was 88,136,000,000 USD for the period 2023-07-01 to 2024-06-30 (fiscal year 2024 FY, reported in Form 10-K filed 2024-07-30).
+MSFT NetIncomeLoss was 24,667,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-10-30).
+MSFT NetIncomeLoss was 48,775,000,000 USD for the period 2024-07-01 to 2024-12-31 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-01-29).
+MSFT NetIncomeLoss was 24,108,000,000 USD for the period 2024-10-01 to 2024-12-31 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-01-29).
+MSFT NetIncomeLoss was 74,599,000,000 USD for the period 2024-07-01 to 2025-03-31 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-04-30).
+MSFT NetIncomeLoss was 25,824,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-04-30).
+MSFT NetIncomeLoss was 101,832,000,000 USD for the period 2024-07-01 to 2025-06-30 (fiscal year 2025 FY, reported in Form 10-K filed 2025-07-30).
+MSFT NetIncomeLoss was 27,747,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-10-29).
+MSFT NetIncomeLoss was 66,205,000,000 USD for the period 2025-07-01 to 2025-12-31 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-01-28).
+MSFT NetIncomeLoss was 38,458,000,000 USD for the period 2025-10-01 to 2025-12-31 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-01-28).
+MSFT NetIncomeLoss was 97,983,000,000 USD for the period 2025-07-01 to 2026-03-31 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-04-29).
+MSFT NetIncomeLoss was 31,778,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-04-29).
+MSFT NetIncomeLoss was 133,749,000,000 USD for the period 2025-07-01 to 2026-06-30 (fiscal year 2026 FY, reported in Form 10-K filed 2026-07-29).
+MSFT NetIncomeLoss was 36,629,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-10-28).
+MSFT EarningsPerShareDiluted was 8.85 USD/shares for the period 2023-07-01 to 2024-03-31 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-04-25).
+MSFT EarningsPerShareDiluted was 2.94 USD/shares for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-04-25).
+MSFT EarningsPerShareDiluted was 11.8 USD/shares for the period 2023-07-01 to 2024-06-30 (fiscal year 2024 FY, reported in Form 10-K filed 2024-07-30).
+MSFT EarningsPerShareDiluted was 3.3 USD/shares for the period 2024-07-01 to 2024-09-30 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-10-30).
+MSFT EarningsPerShareDiluted was 6.53 USD/shares for the period 2024-07-01 to 2024-12-31 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-01-29).
+MSFT EarningsPerShareDiluted was 3.23 USD/shares for the period 2024-10-01 to 2024-12-31 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-01-29).
+MSFT EarningsPerShareDiluted was 9.99 USD/shares for the period 2024-07-01 to 2025-03-31 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-04-30).
+MSFT EarningsPerShareDiluted was 3.46 USD/shares for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-04-30).
+MSFT EarningsPerShareDiluted was 13.64 USD/shares for the period 2024-07-01 to 2025-06-30 (fiscal year 2025 FY, reported in Form 10-K filed 2025-07-30).
+MSFT EarningsPerShareDiluted was 3.72 USD/shares for the period 2025-07-01 to 2025-09-30 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-10-29).
+MSFT EarningsPerShareDiluted was 8.87 USD/shares for the period 2025-07-01 to 2025-12-31 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-01-28).
+MSFT EarningsPerShareDiluted was 5.16 USD/shares for the period 2025-10-01 to 2025-12-31 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-01-28).
+MSFT EarningsPerShareDiluted was 13.14 USD/shares for the period 2025-07-01 to 2026-03-31 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-04-29).
+MSFT EarningsPerShareDiluted was 4.27 USD/shares for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-04-29).
+MSFT EarningsPerShareDiluted was 17.95 USD/shares for the period 2025-07-01 to 2026-06-30 (fiscal year 2026 FY, reported in Form 10-K filed 2026-07-29).
+MSFT EarningsPerShareDiluted was 4.92 USD/shares for the period 2026-07-01 to 2026-09-30 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-10-28).
+MSFT ResearchAndDevelopmentExpense was 21,454,000,000 USD for the period 2023-07-01 to 2024-03-31 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-04-25).
+MSFT ResearchAndDevelopmentExpense was 7,653,000,000 USD for the period 2024-01-01 to 2024-03-31 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-04-25).
+MSFT ResearchAndDevelopmentExpense was 29,510,000,000 USD for the period 2023-07-01 to 2024-06-30 (fiscal year 2024 FY, reported in Form 10-K filed 2024-07-30).
+MSFT ResearchAndDevelopmentExpense was 7,544,000,000 USD for the period 2024-07-01 to 2024-09-30 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-10-30).
+MSFT ResearchAndDevelopmentExpense was 15,461,000,000 USD for the period 2024-07-01 to 2024-12-31 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-01-29).
+MSFT ResearchAndDevelopmentExpense was 7,917,000,000 USD for the period 2024-10-01 to 2024-12-31 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-01-29).
+MSFT ResearchAndDevelopmentExpense was 23,659,000,000 USD for the period 2024-07-01 to 2025-03-31 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-04-30).
+MSFT ResearchAndDevelopmentExpense was 8,198,000,000 USD for the period 2025-01-01 to 2025-03-31 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-04-30).
+MSFT ResearchAndDevelopmentExpense was 32,488,000,000 USD for the period 2024-07-01 to 2025-06-30 (fiscal year 2025 FY, reported in Form 10-K filed 2025-07-30).
+MSFT ResearchAndDevelopmentExpense was 8,146,000,000 USD for the period 2025-07-01 to 2025-09-30 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-10-29).
+MSFT ResearchAndDevelopmentExpense was 16,650,000,000 USD for the period 2025-07-01 to 2025-12-31 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-01-28).
+MSFT ResearchAndDevelopmentExpense was 8,504,000,000 USD for the period 2025-10-01 to 2025-12-31 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-01-28).
+MSFT ResearchAndDevelopmentExpense was 25,565,000,000 USD for the period 2025-07-01 to 2026-03-31 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-04-29).
+MSFT ResearchAndDevelopmentExpense was 8,915,000,000 USD for the period 2026-01-01 to 2026-03-31 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-04-29).
+MSFT ResearchAndDevelopmentExpense was 35,562,000,000 USD for the period 2025-07-01 to 2026-06-30 (fiscal year 2026 FY, reported in Form 10-K filed 2026-07-29).
+MSFT ResearchAndDevelopmentExpense was 9,047,000,000 USD for the period 2026-07-01 to 2026-09-30 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-10-28).
+MSFT Assets was 484,275,000,000 USD as of 2024-03-31 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-04-25).
+MSFT Assets was 512,163,000,000 USD as of 2024-06-30 (fiscal year 2024 FY, reported in Form 10-K filed 2024-07-30).
+MSFT Assets was 523,013,000,000 USD as of 2024-09-30 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-10-30).
+MSFT Assets was 533,898,000,000 USD as of 2024-12-31 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-01-29).
+MSFT Assets was 562,624,000,000 USD as of 2025-03-31 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-04-30).
+MSFT Assets was 619,003,000,000 USD as of 2025-06-30 (fiscal year 2025 FY, reported in Form 10-K filed 2025-07-30).
+MSFT Assets was 636,351,000,000 USD as of 2025-09-30 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-10-29).
+MSFT Assets was 665,302,000,000 USD as of 2025-12-31 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-01-28).
+MSFT Assets was 694,228,000,000 USD as of 2026-03-31 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-04-29).
+MSFT Assets was 758,376,000,000 USD as of 2026-06-30 (fiscal year 2026 FY, reported in Form 10-K filed 2026-07-29).
+MSFT Assets was 779,403,000,000 USD as of 2026-09-30 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-10-28).
+MSFT Liabilities was 231,123,000,000 USD as of 2024-03-31 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-04-25).
+MSFT Liabilities was 243,686,000,000 USD as of 2024-06-30 (fiscal year 2024 FY, reported in Form 10-K filed 2024-07-30).
+MSFT Liabilities was 235,290,000,000 USD as of 2024-09-30 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-10-30).
+MSFT Liabilities was 231,203,000,000 USD as of 2024-12-31 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-01-29).
+MSFT Liabilities was 240,733,000,000 USD as of 2025-03-31 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-04-30).
+MSFT Liabilities was 275,524,000,000 USD as of 2025-06-30 (fiscal year 2025 FY, reported in Form 10-K filed 2025-07-30).
+MSFT Liabilities was 273,275,000,000 USD as of 2025-09-30 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-10-29).
+MSFT Liabilities was 274,427,000,000 USD as of 2025-12-31 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-01-28).
+MSFT Liabilities was 279,861,000,000 USD as of 2026-03-31 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-04-29).
+MSFT Liabilities was 315,989,000,000 USD as of 2026-06-30 (fiscal year 2026 FY, reported in Form 10-K filed 2026-07-29).
+MSFT Liabilities was 308,894,000,000 USD as of 2026-09-30 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-10-28).
+MSFT StockholdersEquity was 253,152,000,000 USD as of 2024-03-31 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-04-25).
+MSFT StockholdersEquity was 268,477,000,000 USD as of 2024-06-30 (fiscal year 2024 FY, reported in Form 10-K filed 2024-07-30).
+MSFT StockholdersEquity was 287,723,000,000 USD as of 2024-09-30 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-10-30).
+MSFT StockholdersEquity was 302,695,000,000 USD as of 2024-12-31 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-01-29).
+MSFT StockholdersEquity was 321,891,000,000 USD as of 2025-03-31 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-04-30).
+MSFT StockholdersEquity was 343,479,000,000 USD as of 2025-06-30 (fiscal year 2025 FY, reported in Form 10-K filed 2025-07-30).
+MSFT StockholdersEquity was 363,076,000,000 USD as of 2025-09-30 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-10-29).
+MSFT StockholdersEquity was 390,875,000,000 USD as of 2025-12-31 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-01-28).
+MSFT StockholdersEquity was 414,367,000,000 USD as of 2026-03-31 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-04-29).
+MSFT StockholdersEquity was 442,387,000,000 USD as of 2026-06-30 (fiscal year 2026 FY, reported in Form 10-K filed 2026-07-29).
+MSFT StockholdersEquity was 470,509,000,000 USD as of 2026-09-30 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-10-28).
+MSFT CashAndCashEquivalentsAtCarryingValue was 19,634,000,000 USD as of 2024-03-31 (fiscal year 2024 Q3, reported in Form 10-Q filed 2024-04-25).
+MSFT CashAndCashEquivalentsAtCarryingValue was 18,315,000,000 USD as of 2024-06-30 (fiscal year 2024 FY, reported in Form 10-K filed 2024-07-30).
+MSFT CashAndCashEquivalentsAtCarryingValue was 20,840,000,000 USD as of 2024-09-30 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-10-30).
+MSFT CashAndCashEquivalentsAtCarryingValue was 17,482,000,000 USD as of 2024-12-31 (fiscal year 2025 Q2, reported in Form 10-Q filed 2025-01-29).
+MSFT CashAndCashEquivalentsAtCarryingValue was 28,828,000,000 USD as of 2025-03-31 (fiscal year 2025 Q3, reported in Form 10-Q filed 2025-04-30).
+MSFT CashAndCashEquivalentsAtCarryingValue was 30,242,000,000 USD as of 2025-06-30 (fiscal year 2025 FY, reported in Form 10-K filed 2025-07-30).
+MSFT CashAndCashEquivalentsAtCarryingValue was 28,849,000,000 USD as of 2025-09-30 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-10-29).
+MSFT CashAndCashEquivalentsAtCarryingValue was 24,296,000,000 USD as of 2025-12-31 (fiscal year 2026 Q2, reported in Form 10-Q filed 2026-01-28).
+MSFT CashAndCashEquivalentsAtCarryingValue was 32,105,000,000 USD as of 2026-03-31 (fiscal year 2026 Q3, reported in Form 10-Q filed 2026-04-29).
+MSFT CashAndCashEquivalentsAtCarryingValue was 20,935,000,000 USD as of 2026-06-30 (fiscal year 2026 FY, reported in Form 10-K filed 2026-07-29).
+MSFT CashAndCashEquivalentsAtCarryingValue was 20,281,000,000 USD as of 2026-09-30 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-10-28).

@@ -1,0 +1,158 @@
+NVDA Revenues was 60,922,000,000 USD for the period 2023-01-30 to 2024-01-28 (fiscal year 2024 FY, reported in Form 10-K filed 2024-02-21).
+NVDA Revenues was 26,044,000,000 USD for the period 2024-01-29 to 2024-04-28 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-05-29).
+NVDA Revenues was 56,084,000,000 USD for the period 2024-01-29 to 2024-07-28 (fiscal year 2025 Q2, reported in Form 10-Q filed 2024-08-28).
+NVDA Revenues was 30,040,000,000 USD for the period 2024-04-29 to 2024-07-28 (fiscal year 2025 Q2, reported in Form 10-Q filed 2024-08-28).
+NVDA Revenues was 91,166,000,000 USD for the period 2024-01-29 to 2024-10-27 (fiscal year 2025 Q3, reported in Form 10-Q filed 2024-11-20).
+NVDA Revenues was 35,082,000,000 USD for the period 2024-07-29 to 2024-10-27 (fiscal year 2025 Q3, reported in Form 10-Q filed 2024-11-20).
+NVDA Revenues was 130,497,000,000 USD for the period 2024-01-29 to 2025-01-26 (fiscal year 2025 FY, reported in Form 10-K filed 2025-02-26).
+NVDA Revenues was 44,062,000,000 USD for the period 2025-01-27 to 2025-04-27 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-05-28).
+NVDA Revenues was 90,805,000,000 USD for the period 2025-01-27 to 2025-07-27 (fiscal year 2026 Q2, reported in Form 10-Q filed 2025-08-27).
+NVDA Revenues was 46,743,000,000 USD for the period 2025-04-28 to 2025-07-27 (fiscal year 2026 Q2, reported in Form 10-Q filed 2025-08-27).
+NVDA Revenues was 147,811,000,000 USD for the period 2025-01-27 to 2025-10-26 (fiscal year 2026 Q3, reported in Form 10-Q filed 2025-11-19).
+NVDA Revenues was 57,006,000,000 USD for the period 2025-07-28 to 2025-10-26 (fiscal year 2026 Q3, reported in Form 10-Q filed 2025-11-19).
+NVDA Revenues was 215,938,000,000 USD for the period 2025-01-27 to 2026-01-25 (fiscal year 2026 FY, reported in Form 10-K filed 2026-02-25).
+NVDA Revenues was 81,615,000,000 USD for the period 2026-01-26 to 2026-04-26 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-05-20).
+NVDA Revenues was 177,837,000,000 USD for the period 2026-01-26 to 2026-07-26 (fiscal year 2027 Q2, reported in Form 10-Q filed 2026-08-26).
+NVDA Revenues was 96,221,000,000 USD for the period 2026-04-27 to 2026-07-26 (fiscal year 2027 Q2, reported in Form 10-Q filed 2026-08-26).
+NVDA Revenues was 293,681,000,000 USD for the period 2026-01-26 to 2026-10-25 (fiscal year 2027 Q3, reported in Form 10-Q filed 2026-12-09).
+NVDA Revenues was 115,844,000,000 USD for the period 2026-07-27 to 2026-10-25 (fiscal year 2027 Q3, reported in Form 10-Q filed 2026-12-09).
+NVDA GrossProfit was 44,301,000,000 USD for the period 2023-01-30 to 2024-01-28 (fiscal year 2024 FY, reported in Form 10-K filed 2024-02-21).
+NVDA GrossProfit was 20,406,000,000 USD for the period 2024-01-29 to 2024-04-28 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-05-29).
+NVDA GrossProfit was 42,979,000,000 USD for the period 2024-01-29 to 2024-07-28 (fiscal year 2025 Q2, reported in Form 10-Q filed 2024-08-28).
+NVDA GrossProfit was 22,574,000,000 USD for the period 2024-04-29 to 2024-07-28 (fiscal year 2025 Q2, reported in Form 10-Q filed 2024-08-28).
+NVDA GrossProfit was 69,135,000,000 USD for the period 2024-01-29 to 2024-10-27 (fiscal year 2025 Q3, reported in Form 10-Q filed 2024-11-20).
+NVDA GrossProfit was 26,156,000,000 USD for the period 2024-07-29 to 2024-10-27 (fiscal year 2025 Q3, reported in Form 10-Q filed 2024-11-20).
+NVDA GrossProfit was 97,858,000,000 USD for the period 2024-01-29 to 2025-01-26 (fiscal year 2025 FY, reported in Form 10-K filed 2025-02-26).
+NVDA GrossProfit was 26,668,000,000 USD for the period 2025-01-27 to 2025-04-27 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-05-28).
+NVDA GrossProfit was 60,521,000,000 USD for the period 2025-01-27 to 2025-07-27 (fiscal year 2026 Q2, reported in Form 10-Q filed 2025-08-27).
+NVDA GrossProfit was 33,853,000,000 USD for the period 2025-04-28 to 2025-07-27 (fiscal year 2026 Q2, reported in Form 10-Q filed 2025-08-27).
+NVDA GrossProfit was 102,370,000,000 USD for the period 2025-01-27 to 2025-10-26 (fiscal year 2026 Q3, reported in Form 10-Q filed 2025-11-19).
+NVDA GrossProfit was 41,849,000,000 USD for the period 2025-07-28 to 2025-10-26 (fiscal year 2026 Q3, reported in Form 10-Q filed 2025-11-19).
+NVDA GrossProfit was 153,463,000,000 USD for the period 2025-01-27 to 2026-01-25 (fiscal year 2026 FY, reported in Form 10-K filed 2026-02-25).
+NVDA GrossProfit was 61,157,000,000 USD for the period 2026-01-26 to 2026-04-26 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-05-20).
+NVDA GrossProfit was 133,299,000,000 USD for the period 2026-01-26 to 2026-07-26 (fiscal year 2027 Q2, reported in Form 10-Q filed 2026-08-26).
+NVDA GrossProfit was 72,142,000,000 USD for the period 2026-04-27 to 2026-07-26 (fiscal year 2027 Q2, reported in Form 10-Q filed 2026-08-26).
+NVDA GrossProfit was 219,976,000,000 USD for the period 2026-01-26 to 2026-10-25 (fiscal year 2027 Q3, reported in Form 10-Q filed 2026-12-09).
+NVDA GrossProfit was 86,676,000,000 USD for the period 2026-07-27 to 2026-10-25 (fiscal year 2027 Q3, reported in Form 10-Q filed 2026-12-09).
+NVDA OperatingIncomeLoss was 32,972,000,000 USD for the period 2023-01-30 to 2024-01-28 (fiscal year 2024 FY, reported in Form 10-K filed 2024-02-21).
+NVDA OperatingIncomeLoss was 16,909,000,000 USD for the period 2024-01-29 to 2024-04-28 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-05-29).
+NVDA OperatingIncomeLoss was 35,551,000,000 USD for the period 2024-01-29 to 2024-07-28 (fiscal year 2025 Q2, reported in Form 10-Q filed 2024-08-28).
+NVDA OperatingIncomeLoss was 18,642,000,000 USD for the period 2024-04-29 to 2024-07-28 (fiscal year 2025 Q2, reported in Form 10-Q filed 2024-08-28).
+NVDA OperatingIncomeLoss was 57,419,000,000 USD for the period 2024-01-29 to 2024-10-27 (fiscal year 2025 Q3, reported in Form 10-Q filed 2024-11-20).
+NVDA OperatingIncomeLoss was 21,869,000,000 USD for the period 2024-07-29 to 2024-10-27 (fiscal year 2025 Q3, reported in Form 10-Q filed 2024-11-20).
+NVDA OperatingIncomeLoss was 81,453,000,000 USD for the period 2024-01-29 to 2025-01-26 (fiscal year 2025 FY, reported in Form 10-K filed 2025-02-26).
+NVDA OperatingIncomeLoss was 21,638,000,000 USD for the period 2025-01-27 to 2025-04-27 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-05-28).
+NVDA OperatingIncomeLoss was 50,078,000,000 USD for the period 2025-01-27 to 2025-07-27 (fiscal year 2026 Q2, reported in Form 10-Q filed 2025-08-27).
+NVDA OperatingIncomeLoss was 28,440,000,000 USD for the period 2025-04-28 to 2025-07-27 (fiscal year 2026 Q2, reported in Form 10-Q filed 2025-08-27).
+NVDA OperatingIncomeLoss was 86,088,000,000 USD for the period 2025-01-27 to 2025-10-26 (fiscal year 2026 Q3, reported in Form 10-Q filed 2025-11-19).
+NVDA OperatingIncomeLoss was 36,010,000,000 USD for the period 2025-07-28 to 2025-10-26 (fiscal year 2026 Q3, reported in Form 10-Q filed 2025-11-19).
+NVDA OperatingIncomeLoss was 130,387,000,000 USD for the period 2025-01-27 to 2026-01-25 (fiscal year 2026 FY, reported in Form 10-K filed 2026-02-25).
+NVDA OperatingIncomeLoss was 53,536,000,000 USD for the period 2026-01-26 to 2026-04-26 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-05-20).
+NVDA OperatingIncomeLoss was 117,270,000,000 USD for the period 2026-01-26 to 2026-07-26 (fiscal year 2027 Q2, reported in Form 10-Q filed 2026-08-26).
+NVDA OperatingIncomeLoss was 63,734,000,000 USD for the period 2026-04-27 to 2026-07-26 (fiscal year 2027 Q2, reported in Form 10-Q filed 2026-08-26).
+NVDA OperatingIncomeLoss was 194,791,000,000 USD for the period 2026-01-26 to 2026-10-25 (fiscal year 2027 Q3, reported in Form 10-Q filed 2026-12-09).
+NVDA OperatingIncomeLoss was 77,520,000,000 USD for the period 2026-07-27 to 2026-10-25 (fiscal year 2027 Q3, reported in Form 10-Q filed 2026-12-09).
+NVDA NetIncomeLoss was 29,760,000,000 USD for the period 2023-01-30 to 2024-01-28 (fiscal year 2024 FY, reported in Form 10-K filed 2024-02-21).
+NVDA NetIncomeLoss was 14,881,000,000 USD for the period 2024-01-29 to 2024-04-28 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-05-29).
+NVDA NetIncomeLoss was 31,480,000,000 USD for the period 2024-01-29 to 2024-07-28 (fiscal year 2025 Q2, reported in Form 10-Q filed 2024-08-28).
+NVDA NetIncomeLoss was 16,599,000,000 USD for the period 2024-04-29 to 2024-07-28 (fiscal year 2025 Q2, reported in Form 10-Q filed 2024-08-28).
+NVDA NetIncomeLoss was 50,789,000,000 USD for the period 2024-01-29 to 2024-10-27 (fiscal year 2025 Q3, reported in Form 10-Q filed 2024-11-20).
+NVDA NetIncomeLoss was 19,309,000,000 USD for the period 2024-07-29 to 2024-10-27 (fiscal year 2025 Q3, reported in Form 10-Q filed 2024-11-20).
+NVDA NetIncomeLoss was 72,880,000,000 USD for the period 2024-01-29 to 2025-01-26 (fiscal year 2025 FY, reported in Form 10-K filed 2025-02-26).
+NVDA NetIncomeLoss was 18,775,000,000 USD for the period 2025-01-27 to 2025-04-27 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-05-28).
+NVDA NetIncomeLoss was 45,197,000,000 USD for the period 2025-01-27 to 2025-07-27 (fiscal year 2026 Q2, reported in Form 10-Q filed 2025-08-27).
+NVDA NetIncomeLoss was 26,422,000,000 USD for the period 2025-04-28 to 2025-07-27 (fiscal year 2026 Q2, reported in Form 10-Q filed 2025-08-27).
+NVDA NetIncomeLoss was 77,107,000,000 USD for the period 2025-01-27 to 2025-10-26 (fiscal year 2026 Q3, reported in Form 10-Q filed 2025-11-19).
+NVDA NetIncomeLoss was 31,910,000,000 USD for the period 2025-07-28 to 2025-10-26 (fiscal year 2026 Q3, reported in Form 10-Q filed 2025-11-19).
+NVDA NetIncomeLoss was 120,067,000,000 USD for the period 2025-01-27 to 2026-01-25 (fiscal year 2026 FY, reported in Form 10-K filed 2026-02-25).
+NVDA NetIncomeLoss was 58,321,000,000 USD for the period 2026-01-26 to 2026-04-26 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-05-20).
+NVDA NetIncomeLoss was 118,010,000,000 USD for the period 2026-01-26 to 2026-07-26 (fiscal year 2027 Q2, reported in Form 10-Q filed 2026-08-26).
+NVDA NetIncomeLoss was 59,688,000,000 USD for the period 2026-04-27 to 2026-07-26 (fiscal year 2027 Q2, reported in Form 10-Q filed 2026-08-26).
+NVDA NetIncomeLoss was 183,297,000,000 USD for the period 2026-01-26 to 2026-10-25 (fiscal year 2027 Q3, reported in Form 10-Q filed 2026-12-09).
+NVDA NetIncomeLoss was 65,287,000,000 USD for the period 2026-07-27 to 2026-10-25 (fiscal year 2027 Q3, reported in Form 10-Q filed 2026-12-09).
+NVDA EarningsPerShareDiluted was 11.93 USD/shares for the period 2023-01-30 to 2024-01-28 (fiscal year 2024 FY, reported in Form 10-K filed 2024-02-21).
+NVDA EarningsPerShareDiluted was 1.19 USD/shares for the period 2023-01-30 to 2024-01-28 (fiscal year 2025 FY, reported in Form 10-K filed 2025-02-26).
+NVDA EarningsPerShareDiluted was 5.98 USD/shares for the period 2024-01-29 to 2024-04-28 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-05-29).
+NVDA EarningsPerShareDiluted was 0.6 USD/shares for the period 2024-01-29 to 2024-04-28 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-05-28).
+NVDA EarningsPerShareDiluted was 1.27 USD/shares for the period 2024-01-29 to 2024-07-28 (fiscal year 2025 Q2, reported in Form 10-Q filed 2024-08-28).
+NVDA EarningsPerShareDiluted was 0.67 USD/shares for the period 2024-04-29 to 2024-07-28 (fiscal year 2025 Q2, reported in Form 10-Q filed 2024-08-28).
+NVDA EarningsPerShareDiluted was 2.04 USD/shares for the period 2024-01-29 to 2024-10-27 (fiscal year 2025 Q3, reported in Form 10-Q filed 2024-11-20).
+NVDA EarningsPerShareDiluted was 0.78 USD/shares for the period 2024-07-29 to 2024-10-27 (fiscal year 2025 Q3, reported in Form 10-Q filed 2024-11-20).
+NVDA EarningsPerShareDiluted was 2.94 USD/shares for the period 2024-01-29 to 2025-01-26 (fiscal year 2025 FY, reported in Form 10-K filed 2025-02-26).
+NVDA EarningsPerShareDiluted was 0.76 USD/shares for the period 2025-01-27 to 2025-04-27 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-05-28).
+NVDA EarningsPerShareDiluted was 1.84 USD/shares for the period 2025-01-27 to 2025-07-27 (fiscal year 2026 Q2, reported in Form 10-Q filed 2025-08-27).
+NVDA EarningsPerShareDiluted was 1.08 USD/shares for the period 2025-04-28 to 2025-07-27 (fiscal year 2026 Q2, reported in Form 10-Q filed 2025-08-27).
+NVDA EarningsPerShareDiluted was 3.14 USD/shares for the period 2025-01-27 to 2025-10-26 (fiscal year 2026 Q3, reported in Form 10-Q filed 2025-11-19).
+NVDA EarningsPerShareDiluted was 1.3 USD/shares for the period 2025-07-28 to 2025-10-26 (fiscal year 2026 Q3, reported in Form 10-Q filed 2025-11-19).
+NVDA EarningsPerShareDiluted was 4.9 USD/shares for the period 2025-01-27 to 2026-01-25 (fiscal year 2026 FY, reported in Form 10-K filed 2026-02-25).
+NVDA EarningsPerShareDiluted was 2.39 USD/shares for the period 2026-01-26 to 2026-04-26 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-05-20).
+NVDA EarningsPerShareDiluted was 4.85 USD/shares for the period 2026-01-26 to 2026-07-26 (fiscal year 2027 Q2, reported in Form 10-Q filed 2026-08-26).
+NVDA EarningsPerShareDiluted was 2.46 USD/shares for the period 2026-04-27 to 2026-07-26 (fiscal year 2027 Q2, reported in Form 10-Q filed 2026-08-26).
+NVDA EarningsPerShareDiluted was 7.55 USD/shares for the period 2026-01-26 to 2026-10-25 (fiscal year 2027 Q3, reported in Form 10-Q filed 2026-12-09).
+NVDA EarningsPerShareDiluted was 2.7 USD/shares for the period 2026-07-27 to 2026-10-25 (fiscal year 2027 Q3, reported in Form 10-Q filed 2026-12-09).
+NVDA ResearchAndDevelopmentExpense was 8,675,000,000 USD for the period 2023-01-30 to 2024-01-28 (fiscal year 2024 FY, reported in Form 10-K filed 2024-02-21).
+NVDA ResearchAndDevelopmentExpense was 2,720,000,000 USD for the period 2024-01-29 to 2024-04-28 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-05-29).
+NVDA ResearchAndDevelopmentExpense was 5,810,000,000 USD for the period 2024-01-29 to 2024-07-28 (fiscal year 2025 Q2, reported in Form 10-Q filed 2024-08-28).
+NVDA ResearchAndDevelopmentExpense was 3,090,000,000 USD for the period 2024-04-29 to 2024-07-28 (fiscal year 2025 Q2, reported in Form 10-Q filed 2024-08-28).
+NVDA ResearchAndDevelopmentExpense was 9,200,000,000 USD for the period 2024-01-29 to 2024-10-27 (fiscal year 2025 Q3, reported in Form 10-Q filed 2024-11-20).
+NVDA ResearchAndDevelopmentExpense was 3,390,000,000 USD for the period 2024-07-29 to 2024-10-27 (fiscal year 2025 Q3, reported in Form 10-Q filed 2024-11-20).
+NVDA ResearchAndDevelopmentExpense was 12,914,000,000 USD for the period 2024-01-29 to 2025-01-26 (fiscal year 2025 FY, reported in Form 10-K filed 2025-02-26).
+NVDA ResearchAndDevelopmentExpense was 3,989,000,000 USD for the period 2025-01-27 to 2025-04-27 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-05-28).
+NVDA ResearchAndDevelopmentExpense was 8,280,000,000 USD for the period 2025-01-27 to 2025-07-27 (fiscal year 2026 Q2, reported in Form 10-Q filed 2025-08-27).
+NVDA ResearchAndDevelopmentExpense was 4,291,000,000 USD for the period 2025-04-28 to 2025-07-27 (fiscal year 2026 Q2, reported in Form 10-Q filed 2025-08-27).
+NVDA ResearchAndDevelopmentExpense was 12,985,000,000 USD for the period 2025-01-27 to 2025-10-26 (fiscal year 2026 Q3, reported in Form 10-Q filed 2025-11-19).
+NVDA ResearchAndDevelopmentExpense was 4,705,000,000 USD for the period 2025-07-28 to 2025-10-26 (fiscal year 2026 Q3, reported in Form 10-Q filed 2025-11-19).
+NVDA ResearchAndDevelopmentExpense was 18,497,000,000 USD for the period 2025-01-27 to 2026-01-25 (fiscal year 2026 FY, reported in Form 10-K filed 2026-02-25).
+NVDA ResearchAndDevelopmentExpense was 6,321,000,000 USD for the period 2026-01-26 to 2026-04-26 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-05-20).
+NVDA ResearchAndDevelopmentExpense was 13,375,000,000 USD for the period 2026-01-26 to 2026-07-26 (fiscal year 2027 Q2, reported in Form 10-Q filed 2026-08-26).
+NVDA ResearchAndDevelopmentExpense was 7,054,000,000 USD for the period 2026-04-27 to 2026-07-26 (fiscal year 2027 Q2, reported in Form 10-Q filed 2026-08-26).
+NVDA ResearchAndDevelopmentExpense was 20,829,000,000 USD for the period 2026-01-26 to 2026-10-25 (fiscal year 2027 Q3, reported in Form 10-Q filed 2026-12-09).
+NVDA ResearchAndDevelopmentExpense was 7,454,000,000 USD for the period 2026-07-27 to 2026-10-25 (fiscal year 2027 Q3, reported in Form 10-Q filed 2026-12-09).
+NVDA Assets was 65,728,000,000 USD as of 2024-01-28 (fiscal year 2024 FY, reported in Form 10-K filed 2024-02-21).
+NVDA Assets was 77,072,000,000 USD as of 2024-04-28 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-05-29).
+NVDA Assets was 85,227,000,000 USD as of 2024-07-28 (fiscal year 2025 Q2, reported in Form 10-Q filed 2024-08-28).
+NVDA Assets was 96,013,000,000 USD as of 2024-10-27 (fiscal year 2025 Q3, reported in Form 10-Q filed 2024-11-20).
+NVDA Assets was 111,601,000,000 USD as of 2025-01-26 (fiscal year 2025 FY, reported in Form 10-K filed 2025-02-26).
+NVDA Assets was 125,254,000,000 USD as of 2025-04-27 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-05-28).
+NVDA Assets was 140,740,000,000 USD as of 2025-07-27 (fiscal year 2026 Q2, reported in Form 10-Q filed 2025-08-27).
+NVDA Assets was 161,148,000,000 USD as of 2025-10-26 (fiscal year 2026 Q3, reported in Form 10-Q filed 2025-11-19).
+NVDA Assets was 206,803,000,000 USD as of 2026-01-25 (fiscal year 2026 FY, reported in Form 10-K filed 2026-02-25).
+NVDA Assets was 259,474,000,000 USD as of 2026-04-26 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-05-20).
+NVDA Assets was 320,272,000,000 USD as of 2026-07-26 (fiscal year 2027 Q2, reported in Form 10-Q filed 2026-08-26).
+NVDA Assets was 372,188,000,000 USD as of 2026-10-25 (fiscal year 2027 Q3, reported in Form 10-Q filed 2026-12-09).
+NVDA Liabilities was 22,750,000,000 USD as of 2024-01-28 (fiscal year 2024 FY, reported in Form 10-K filed 2024-02-21).
+NVDA Liabilities was 27,930,000,000 USD as of 2024-04-28 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-05-29).
+NVDA Liabilities was 27,070,000,000 USD as of 2024-07-28 (fiscal year 2025 Q2, reported in Form 10-Q filed 2024-08-28).
+NVDA Liabilities was 30,114,000,000 USD as of 2024-10-27 (fiscal year 2025 Q3, reported in Form 10-Q filed 2024-11-20).
+NVDA Liabilities was 32,274,000,000 USD as of 2025-01-26 (fiscal year 2025 FY, reported in Form 10-K filed 2025-02-26).
+NVDA Liabilities was 41,411,000,000 USD as of 2025-04-27 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-05-28).
+NVDA Liabilities was 40,609,000,000 USD as of 2025-07-27 (fiscal year 2026 Q2, reported in Form 10-Q filed 2025-08-27).
+NVDA Liabilities was 42,251,000,000 USD as of 2025-10-26 (fiscal year 2026 Q3, reported in Form 10-Q filed 2025-11-19).
+NVDA Liabilities was 49,510,000,000 USD as of 2026-01-25 (fiscal year 2026 FY, reported in Form 10-K filed 2026-02-25).
+NVDA Liabilities was 64,000,000,000 USD as of 2026-04-26 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-05-20).
+NVDA Liabilities was 91,288,000,000 USD as of 2026-07-26 (fiscal year 2027 Q2, reported in Form 10-Q filed 2026-08-26).
+NVDA Liabilities was 105,522,000,000 USD as of 2026-10-25 (fiscal year 2027 Q3, reported in Form 10-Q filed 2026-12-09).
+NVDA StockholdersEquity was 42,978,000,000 USD as of 2024-01-28 (fiscal year 2024 FY, reported in Form 10-K filed 2024-02-21).
+NVDA StockholdersEquity was 49,142,000,000 USD as of 2024-04-28 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-05-29).
+NVDA StockholdersEquity was 58,157,000,000 USD as of 2024-07-28 (fiscal year 2025 Q2, reported in Form 10-Q filed 2024-08-28).
+NVDA StockholdersEquity was 65,899,000,000 USD as of 2024-10-27 (fiscal year 2025 Q3, reported in Form 10-Q filed 2024-11-20).
+NVDA StockholdersEquity was 79,327,000,000 USD as of 2025-01-26 (fiscal year 2025 FY, reported in Form 10-K filed 2025-02-26).
+NVDA StockholdersEquity was 83,843,000,000 USD as of 2025-04-27 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-05-28).
+NVDA StockholdersEquity was 100,131,000,000 USD as of 2025-07-27 (fiscal year 2026 Q2, reported in Form 10-Q filed 2025-08-27).
+NVDA StockholdersEquity was 118,897,000,000 USD as of 2025-10-26 (fiscal year 2026 Q3, reported in Form 10-Q filed 2025-11-19).
+NVDA StockholdersEquity was 157,293,000,000 USD as of 2026-01-25 (fiscal year 2026 FY, reported in Form 10-K filed 2026-02-25).
+NVDA StockholdersEquity was 195,474,000,000 USD as of 2026-04-26 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-05-20).
+NVDA StockholdersEquity was 228,984,000,000 USD as of 2026-07-26 (fiscal year 2027 Q2, reported in Form 10-Q filed 2026-08-26).
+NVDA StockholdersEquity was 266,666,000,000 USD as of 2026-10-25 (fiscal year 2027 Q3, reported in Form 10-Q filed 2026-12-09).
+NVDA CashAndCashEquivalentsAtCarryingValue was 7,280,000,000 USD as of 2024-01-28 (fiscal year 2024 FY, reported in Form 10-K filed 2024-02-21).
+NVDA CashAndCashEquivalentsAtCarryingValue was 7,587,000,000 USD as of 2024-04-28 (fiscal year 2025 Q1, reported in Form 10-Q filed 2024-05-29).
+NVDA CashAndCashEquivalentsAtCarryingValue was 8,563,000,000 USD as of 2024-07-28 (fiscal year 2025 Q2, reported in Form 10-Q filed 2024-08-28).
+NVDA CashAndCashEquivalentsAtCarryingValue was 9,107,000,000 USD as of 2024-10-27 (fiscal year 2025 Q3, reported in Form 10-Q filed 2024-11-20).
+NVDA CashAndCashEquivalentsAtCarryingValue was 8,589,000,000 USD as of 2025-01-26 (fiscal year 2025 FY, reported in Form 10-K filed 2025-02-26).
+NVDA CashAndCashEquivalentsAtCarryingValue was 15,234,000,000 USD as of 2025-04-27 (fiscal year 2026 Q1, reported in Form 10-Q filed 2025-05-28).
+NVDA CashAndCashEquivalentsAtCarryingValue was 11,639,000,000 USD as of 2025-07-27 (fiscal year 2026 Q2, reported in Form 10-Q filed 2025-08-27).
+NVDA CashAndCashEquivalentsAtCarryingValue was 11,486,000,000 USD as of 2025-10-26 (fiscal year 2026 Q3, reported in Form 10-Q filed 2025-11-19).
+NVDA CashAndCashEquivalentsAtCarryingValue was 10,605,000,000 USD as of 2026-01-25 (fiscal year 2026 FY, reported in Form 10-K filed 2026-02-25).
+NVDA CashAndCashEquivalentsAtCarryingValue was 13,237,000,000 USD as of 2026-04-26 (fiscal year 2027 Q1, reported in Form 10-Q filed 2026-05-20).
+NVDA CashAndCashEquivalentsAtCarryingValue was 22,443,000,000 USD as of 2026-07-26 (fiscal year 2027 Q2, reported in Form 10-Q filed 2026-08-26).
+NVDA CashAndCashEquivalentsAtCarryingValue was 29,089,000,000 USD as of 2026-10-25 (fiscal year 2027 Q3, reported in Form 10-Q filed 2026-12-09).
