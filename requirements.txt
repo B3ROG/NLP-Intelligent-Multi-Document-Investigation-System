@@ -1,15 +1,20 @@
-requests
+# Python 3.12 recommended (3.14 lacked wheels for torch/faiss at the time of development)
+# Versions below are those installed during development; run `pip freeze > requirements-lock.txt` for the exact lock.
+requests==2.34.2
 beautifulsoup4
 lxml
-numpy
-pandas
-scikit-learn
-sentence-transformers
-faiss-cpu
-transformers
-datasets
-peft
-torch
-spacy
-streamlit
-datasketch
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+torch==2.15.0
+transformers==5.27.1
+sentence-transformers==6.3.0
+faiss-cpu==1.16.1
+sentencepiece
+protobuf
+spacy==3.8.21
+streamlit==1.68.0
+pypdf==7.3.1
+# optional: parameter-efficient fine-tuning variant (train_nli.py --lora); the reported model was fully fine-tuned
+# peft
+# spaCy model (not on PyPI): python -m spacy download en_core_web_sm
