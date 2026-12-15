@@ -39,8 +39,8 @@ Generative AI, pretrained models and external libraries are permitted by the bri
     scored 1.0 on templated claims); the report states the limited, accurate conclusion.
 
 ## 4. Verification of AI-generated content
-* Executed every script on the real corpus and inspected outputs. [CHECK]
+* Executed every script on the real corpus and inspected outputs. 
 * Evaluation data kept separate: dev/test split of queries; NLI split by company; real NLI test set never used for training.
-* All reported numbers come from files in `eval/` produced by the scripts above; none were typed by hand. [CHECK]
+* All reported numbers come from files in `eval/` produced by the scripts above; none were typed by hand. 
 * I can explain BM25, reciprocal rank fusion, MinHash/LSH, the NLI fine-tuning setup (full fine-tuning, not LoRA) and
   the verifier logic. [CHECK: prepare for the oral exam]
