@@ -77,6 +77,45 @@
           197
         ]
       ]
+    },
+    "test_real(auto-labelled+audited)": {
+      "n": 108,
+      "accuracy": 0.7963,
+      "macro_f1": 0.2955,
+      "per_class": {
+        "entailment": {
+          "p": 0.0,
+          "r": 0.0,
+          "f1": 0.0
+        },
+        "contradiction": {
+          "p": 0.0,
+          "r": 0.0,
+          "f1": 0.0
+        },
+        "neutral": {
+          "p": 0.796,
+          "r": 1.0,
+          "f1": 0.887
+        }
+      },
+      "confusion[rows=gold,cols=pred,order=entailment,contradiction,neutral]": [
+        [
+          0,
+          0,
+          11
+        ],
+        [
+          0,
+          0,
+          11
+        ],
+        [
+          0,
+          0,
+          86
+        ]
+      ]
     }
   },
   "zero-shot NLI": {
@@ -157,6 +196,45 @@
           53
         ]
       ]
+    },
+    "test_real(auto-labelled+audited)": {
+      "n": 108,
+      "accuracy": 0.3981,
+      "macro_f1": 0.4002,
+      "per_class": {
+        "entailment": {
+          "p": 0.262,
+          "r": 1.0,
+          "f1": 0.415
+        },
+        "contradiction": {
+          "p": 0.244,
+          "r": 1.0,
+          "f1": 0.393
+        },
+        "neutral": {
+          "p": 1.0,
+          "r": 0.244,
+          "f1": 0.393
+        }
+      },
+      "confusion[rows=gold,cols=pred,order=entailment,contradiction,neutral]": [
+        [
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          11,
+          0
+        ],
+        [
+          31,
+          34,
+          21
+        ]
+      ]
     }
   },
   "fine-tuned NLI": {
@@ -198,22 +276,22 @@
           150
         ]
       ],
-      "ms_per_pair": 15.5
+      "ms_per_pair": 15.7
     },
     "test_synth(TSLA)": {
       "n": 600,
-      "accuracy": 0.9667,
-      "macro_f1": 0.9667,
+      "accuracy": 0.9733,
+      "macro_f1": 0.9733,
       "per_class": {
         "entailment": {
-          "p": 0.974,
-          "r": 0.925,
-          "f1": 0.949
+          "p": 0.989,
+          "r": 0.93,
+          "f1": 0.959
         },
         "contradiction": {
-          "p": 0.929,
-          "r": 0.98,
-          "f1": 0.954
+          "p": 0.934,
+          "r": 0.995,
+          "f1": 0.964
         },
         "neutral": {
           "p": 1.0,
@@ -223,13 +301,13 @@
       },
       "confusion[rows=gold,cols=pred,order=entailment,contradiction,neutral]": [
         [
-          185,
-          15,
+          186,
+          14,
           0
         ],
         [
-          4,
-          196,
+          1,
+          199,
           0
         ],
         [
@@ -238,13 +316,53 @@
           199
         ]
       ],
-      "ms_per_pair": 15.3
+      "ms_per_pair": 15.8
+    },
+    "test_real(auto-labelled+audited)": {
+      "n": 108,
+      "accuracy": 0.6019,
+      "macro_f1": 0.5671,
+      "per_class": {
+        "entailment": {
+          "p": 0.282,
+          "r": 1.0,
+          "f1": 0.44
+        },
+        "contradiction": {
+          "p": 0.423,
+          "r": 1.0,
+          "f1": 0.595
+        },
+        "neutral": {
+          "p": 1.0,
+          "r": 0.5,
+          "f1": 0.667
+        }
+      },
+      "confusion[rows=gold,cols=pred,order=entailment,contradiction,neutral]": [
+        [
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          11,
+          0
+        ],
+        [
+          28,
+          15,
+          43
+        ]
+      ],
+      "ms_per_pair": 28.2
     }
   },
   "_training": {
     "epochs": 3,
     "best_dev_macro_f1": 1.0,
-    "train_seconds": 1055,
+    "train_seconds": 1068,
     "model": "cross-encoder/nli-deberta-v3-xsmall",
     "lora": false,
     "lr": 3e-05,
