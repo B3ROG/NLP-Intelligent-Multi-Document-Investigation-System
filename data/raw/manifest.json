@@ -1,0 +1,492 @@
+[
+  {
+    "ticker": "AAPL",
+    "type": "xbrl_json",
+    "path": "data\\raw\\xbrl_json\\AAPL_companyfacts.json"
+  },
+  {
+    "ticker": "AAPL",
+    "cik": 320193,
+    "form": "10-K",
+    "accession": "0000320193-26-000026",
+    "filing_date": "2026-11-03",
+    "report_date": "2026-09-26",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\AAPL_10-K_0000320193-26-000026.html"
+  },
+  {
+    "ticker": "AAPL",
+    "cik": 320193,
+    "form": "8-K",
+    "accession": "0000320193-26-000024",
+    "filing_date": "2026-11-02",
+    "report_date": "2026-11-02",
+    "type": "press_release",
+    "path": "data\\raw\\press_release\\AAPL_8K_0000320193-26-000024.html"
+  },
+  {
+    "ticker": "AAPL",
+    "cik": 320193,
+    "form": "10-Q",
+    "accession": "0000320193-26-000020",
+    "filing_date": "2026-07-31",
+    "report_date": "2026-06-27",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\AAPL_10-Q_0000320193-26-000020.html"
+  },
+  {
+    "ticker": "AAPL",
+    "cik": 320193,
+    "form": "8-K",
+    "accession": "0000320193-26-000018",
+    "filing_date": "2026-07-30",
+    "report_date": "2026-07-30",
+    "type": "press_release",
+    "path": "data\\raw\\press_release\\AAPL_8K_0000320193-26-000018.html"
+  },
+  {
+    "ticker": "AAPL",
+    "cik": 320193,
+    "form": "10-Q",
+    "accession": "0000320193-26-000013",
+    "filing_date": "2026-05-01",
+    "report_date": "2026-03-28",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\AAPL_10-Q_0000320193-26-000013.html"
+  },
+  {
+    "ticker": "AAPL",
+    "cik": 320193,
+    "form": "8-K",
+    "accession": "0000320193-26-000011",
+    "filing_date": "2026-04-30",
+    "report_date": "2026-04-30",
+    "type": "press_release",
+    "path": "data\\raw\\press_release\\AAPL_8K_0000320193-26-000011.html"
+  },
+  {
+    "ticker": "AAPL",
+    "cik": 320193,
+    "form": "10-Q",
+    "accession": "0000320193-26-000006",
+    "filing_date": "2026-01-30",
+    "report_date": "2025-12-27",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\AAPL_10-Q_0000320193-26-000006.html"
+  },
+  {
+    "ticker": "AAPL",
+    "cik": 320193,
+    "form": "8-K",
+    "accession": "0000320193-26-000005",
+    "filing_date": "2026-01-29",
+    "report_date": "2026-01-29",
+    "type": "press_release",
+    "path": "data\\raw\\press_release\\AAPL_8K_0000320193-26-000005.html"
+  },
+  {
+    "ticker": "AAPL",
+    "cik": 320193,
+    "form": "10-K",
+    "accession": "0000320193-25-000079",
+    "filing_date": "2025-10-31",
+    "report_date": "2025-09-27",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\AAPL_10-K_0000320193-25-000079.html"
+  },
+  {
+    "ticker": "MSFT",
+    "type": "xbrl_json",
+    "path": "data\\raw\\xbrl_json\\MSFT_companyfacts.json"
+  },
+  {
+    "ticker": "MSFT",
+    "cik": 789019,
+    "form": "8-K",
+    "accession": "0001193125-26-436149",
+    "filing_date": "2026-10-28",
+    "report_date": "2026-10-28",
+    "type": "press_release",
+    "path": "data\\raw\\press_release\\MSFT_8K_0001193125-26-436149.html"
+  },
+  {
+    "ticker": "MSFT",
+    "cik": 789019,
+    "form": "10-Q",
+    "accession": "0001193125-26-436133",
+    "filing_date": "2026-10-28",
+    "report_date": "2026-09-30",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\MSFT_10-Q_0001193125-26-436133.html"
+  },
+  {
+    "ticker": "MSFT",
+    "cik": 789019,
+    "form": "8-K",
+    "accession": "0001193125-26-436122",
+    "filing_date": "2026-10-28",
+    "report_date": "2026-10-28",
+    "type": "press_release",
+    "path": "data\\raw\\press_release\\MSFT_8K_0001193125-26-436122.html"
+  },
+  {
+    "ticker": "MSFT",
+    "cik": 789019,
+    "form": "8-K",
+    "accession": "0001193125-26-380280",
+    "filing_date": "2026-09-02",
+    "report_date": "2026-09-02",
+    "type": "press_release",
+    "path": "data\\raw\\press_release\\MSFT_8K_0001193125-26-380280.html"
+  },
+  {
+    "ticker": "MSFT",
+    "cik": 789019,
+    "form": "10-K",
+    "accession": "0001193125-26-323660",
+    "filing_date": "2026-07-29",
+    "report_date": "2026-06-30",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\MSFT_10-K_0001193125-26-323660.html"
+  },
+  {
+    "ticker": "MSFT",
+    "cik": 789019,
+    "form": "8-K",
+    "accession": "0001193125-26-323632",
+    "filing_date": "2026-07-29",
+    "report_date": "2026-07-29",
+    "type": "press_release",
+    "path": "data\\raw\\press_release\\MSFT_8K_0001193125-26-323632.html"
+  },
+  {
+    "ticker": "MSFT",
+    "cik": 789019,
+    "form": "10-Q",
+    "accession": "0001193125-26-191507",
+    "filing_date": "2026-04-29",
+    "report_date": "2026-03-31",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\MSFT_10-Q_0001193125-26-191507.html"
+  },
+  {
+    "ticker": "MSFT",
+    "cik": 789019,
+    "form": "10-Q",
+    "accession": "0001193125-26-027207",
+    "filing_date": "2026-01-28",
+    "report_date": "2025-12-31",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\MSFT_10-Q_0001193125-26-027207.html"
+  },
+  {
+    "ticker": "MSFT",
+    "cik": 789019,
+    "form": "10-K",
+    "accession": "0000950170-25-100235",
+    "filing_date": "2025-07-30",
+    "report_date": "2025-06-30",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\MSFT_10-K_0000950170-25-100235.html"
+  },
+  {
+    "ticker": "AMZN",
+    "type": "xbrl_json",
+    "path": "data\\raw\\xbrl_json\\AMZN_companyfacts.json"
+  },
+  {
+    "ticker": "AMZN",
+    "cik": 1018724,
+    "form": "8-K",
+    "accession": "0001104659-26-134848",
+    "filing_date": "2026-12-04",
+    "report_date": "2026-12-01",
+    "type": "press_release",
+    "path": "data\\raw\\press_release\\AMZN_8K_0001104659-26-134848.html"
+  },
+  {
+    "ticker": "AMZN",
+    "cik": 1018724,
+    "form": "10-Q",
+    "accession": "0001018724-26-000040",
+    "filing_date": "2026-10-30",
+    "report_date": "2026-09-30",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\AMZN_10-Q_0001018724-26-000040.html"
+  },
+  {
+    "ticker": "AMZN",
+    "cik": 1018724,
+    "form": "8-K",
+    "accession": "0001018724-26-000038",
+    "filing_date": "2026-10-29",
+    "report_date": "2026-10-29",
+    "type": "press_release",
+    "path": "data\\raw\\press_release\\AMZN_8K_0001018724-26-000038.html"
+  },
+  {
+    "ticker": "AMZN",
+    "cik": 1018724,
+    "form": "10-Q",
+    "accession": "0001018724-26-000026",
+    "filing_date": "2026-07-31",
+    "report_date": "2026-06-30",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\AMZN_10-Q_0001018724-26-000026.html"
+  },
+  {
+    "ticker": "AMZN",
+    "cik": 1018724,
+    "form": "8-K",
+    "accession": "0001018724-26-000024",
+    "filing_date": "2026-07-30",
+    "report_date": "2026-07-30",
+    "type": "press_release",
+    "path": "data\\raw\\press_release\\AMZN_8K_0001018724-26-000024.html"
+  },
+  {
+    "ticker": "AMZN",
+    "cik": 1018724,
+    "form": "10-Q",
+    "accession": "0001018724-26-000014",
+    "filing_date": "2026-04-30",
+    "report_date": "2026-03-31",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\AMZN_10-Q_0001018724-26-000014.html"
+  },
+  {
+    "ticker": "AMZN",
+    "cik": 1018724,
+    "form": "8-K",
+    "accession": "0001018724-26-000012",
+    "filing_date": "2026-04-29",
+    "report_date": "2026-04-29",
+    "type": "press_release",
+    "path": "data\\raw\\press_release\\AMZN_8K_0001018724-26-000012.html"
+  },
+  {
+    "ticker": "AMZN",
+    "cik": 1018724,
+    "form": "10-K",
+    "accession": "0001018724-26-000004",
+    "filing_date": "2026-02-06",
+    "report_date": "2025-12-31",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\AMZN_10-K_0001018724-26-000004.html"
+  },
+  {
+    "ticker": "AMZN",
+    "cik": 1018724,
+    "form": "10-K",
+    "accession": "0001018724-25-000004",
+    "filing_date": "2025-02-07",
+    "report_date": "2024-12-31",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\AMZN_10-K_0001018724-25-000004.html"
+  },
+  {
+    "ticker": "NVDA",
+    "type": "xbrl_json",
+    "path": "data\\raw\\xbrl_json\\NVDA_companyfacts.json"
+  },
+  {
+    "ticker": "NVDA",
+    "cik": 1045810,
+    "form": "10-Q",
+    "accession": "0001045810-26-000101",
+    "filing_date": "2026-12-09",
+    "report_date": "2026-10-25",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\NVDA_10-Q_0001045810-26-000101.html"
+  },
+  {
+    "ticker": "NVDA",
+    "cik": 1045810,
+    "form": "10-Q",
+    "accession": "0001045810-26-000075",
+    "filing_date": "2026-08-26",
+    "report_date": "2026-07-26",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\NVDA_10-Q_0001045810-26-000075.html"
+  },
+  {
+    "ticker": "NVDA",
+    "cik": 1045810,
+    "form": "10-Q",
+    "accession": "0001045810-26-000052",
+    "filing_date": "2026-05-20",
+    "report_date": "2026-04-26",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\NVDA_10-Q_0001045810-26-000052.html"
+  },
+  {
+    "ticker": "NVDA",
+    "cik": 1045810,
+    "form": "10-K",
+    "accession": "0001045810-26-000021",
+    "filing_date": "2026-02-25",
+    "report_date": "2026-01-25",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\NVDA_10-K_0001045810-26-000021.html"
+  },
+  {
+    "ticker": "NVDA",
+    "cik": 1045810,
+    "form": "10-K",
+    "accession": "0001045810-25-000023",
+    "filing_date": "2025-02-26",
+    "report_date": "2025-01-26",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\NVDA_10-K_0001045810-25-000023.html"
+  },
+  {
+    "ticker": "META",
+    "type": "xbrl_json",
+    "path": "data\\raw\\xbrl_json\\META_companyfacts.json"
+  },
+  {
+    "ticker": "META",
+    "cik": 1326801,
+    "form": "10-Q",
+    "accession": "0001628280-26-066773",
+    "filing_date": "2026-10-22",
+    "report_date": "2026-09-30",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\META_10-Q_0001628280-26-066773.html"
+  },
+  {
+    "ticker": "META",
+    "cik": 1326801,
+    "form": "10-Q",
+    "accession": "0001628280-26-050705",
+    "filing_date": "2026-07-30",
+    "report_date": "2026-06-30",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\META_10-Q_0001628280-26-050705.html"
+  },
+  {
+    "ticker": "META",
+    "cik": 1326801,
+    "form": "10-Q",
+    "accession": "0001628280-26-028526",
+    "filing_date": "2026-04-30",
+    "report_date": "2026-03-31",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\META_10-Q_0001628280-26-028526.html"
+  },
+  {
+    "ticker": "META",
+    "cik": 1326801,
+    "form": "10-K",
+    "accession": "0001628280-26-003942",
+    "filing_date": "2026-01-29",
+    "report_date": "2025-12-31",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\META_10-K_0001628280-26-003942.html"
+  },
+  {
+    "ticker": "META",
+    "cik": 1326801,
+    "form": "10-K",
+    "accession": "0001326801-25-000017",
+    "filing_date": "2025-01-30",
+    "report_date": "2024-12-31",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\META_10-K_0001326801-25-000017.html"
+  },
+  {
+    "ticker": "TSLA",
+    "type": "xbrl_json",
+    "path": "data\\raw\\xbrl_json\\TSLA_companyfacts.json"
+  },
+  {
+    "ticker": "TSLA",
+    "cik": 1318605,
+    "form": "10-Q",
+    "accession": "0001628280-26-066775",
+    "filing_date": "2026-10-22",
+    "report_date": "2026-09-30",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\TSLA_10-Q_0001628280-26-066775.html"
+  },
+  {
+    "ticker": "TSLA",
+    "cik": 1318605,
+    "form": "10-Q",
+    "accession": "0001628280-26-049270",
+    "filing_date": "2026-07-23",
+    "report_date": "2026-06-30",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\TSLA_10-Q_0001628280-26-049270.html"
+  },
+  {
+    "ticker": "TSLA",
+    "cik": 1318605,
+    "form": "10-Q",
+    "accession": "0001628280-26-026673",
+    "filing_date": "2026-04-23",
+    "report_date": "2026-03-31",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\TSLA_10-Q_0001628280-26-026673.html"
+  },
+  {
+    "ticker": "TSLA",
+    "cik": 1318605,
+    "form": "10-K",
+    "accession": "0001628280-26-003952",
+    "filing_date": "2026-01-29",
+    "report_date": "2025-12-31",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\TSLA_10-K_0001628280-26-003952.html"
+  },
+  {
+    "ticker": "TSLA",
+    "cik": 1318605,
+    "form": "8-K",
+    "accession": "0001104659-25-108507",
+    "filing_date": "2025-11-07",
+    "report_date": "2025-11-06",
+    "type": "press_release",
+    "path": "data\\raw\\press_release\\TSLA_8K_0001104659-25-108507.html"
+  },
+  {
+    "ticker": "TSLA",
+    "cik": 1318605,
+    "form": "8-K",
+    "accession": "0001104659-25-073263",
+    "filing_date": "2025-08-04",
+    "report_date": "2025-08-03",
+    "type": "press_release",
+    "path": "data\\raw\\press_release\\TSLA_8K_0001104659-25-073263.html"
+  },
+  {
+    "ticker": "TSLA",
+    "cik": 1318605,
+    "form": "10-K",
+    "accession": "0001628280-25-003063",
+    "filing_date": "2025-01-30",
+    "report_date": "2024-12-31",
+    "type": "filings_html",
+    "path": "data\\raw\\filings_html\\TSLA_10-K_0001628280-25-003063.html"
+  },
+  {
+    "ticker": "TSLA",
+    "cik": 1318605,
+    "form": "8-K",
+    "accession": "0001628280-24-041816",
+    "filing_date": "2024-10-02",
+    "report_date": "2024-10-02",
+    "type": "press_release",
+    "path": "data\\raw\\press_release\\TSLA_8K_0001628280-24-041816.html"
+  },
+  {
+    "ticker": "TSLA",
+    "cik": 1318605,
+    "form": "8-K",
+    "accession": "0000950170-24-046895",
+    "filing_date": "2024-04-23",
+    "report_date": "2024-04-23",
+    "type": "press_release",
+    "path": "data\\raw\\press_release\\TSLA_8K_0000950170-24-046895.html"
+  }
+]
