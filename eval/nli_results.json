@@ -1,0 +1,255 @@
+{
+  "feature-LR": {
+    "dev_synth(META)": {
+      "n": 450,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "per_class": {
+        "entailment": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        },
+        "contradiction": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        },
+        "neutral": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion[rows=gold,cols=pred,order=entailment,contradiction,neutral]": [
+        [
+          150,
+          0,
+          0
+        ],
+        [
+          0,
+          150,
+          0
+        ],
+        [
+          0,
+          0,
+          150
+        ]
+      ]
+    },
+    "test_synth(TSLA)": {
+      "n": 600,
+      "accuracy": 0.995,
+      "macro_f1": 0.995,
+      "per_class": {
+        "entailment": {
+          "p": 0.985,
+          "r": 1.0,
+          "f1": 0.993
+        },
+        "contradiction": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        },
+        "neutral": {
+          "p": 1.0,
+          "r": 0.985,
+          "f1": 0.992
+        }
+      },
+      "confusion[rows=gold,cols=pred,order=entailment,contradiction,neutral]": [
+        [
+          200,
+          0,
+          0
+        ],
+        [
+          0,
+          200,
+          0
+        ],
+        [
+          3,
+          0,
+          197
+        ]
+      ]
+    }
+  },
+  "zero-shot NLI": {
+    "dev_synth(META)": {
+      "n": 450,
+      "accuracy": 0.4556,
+      "macro_f1": 0.3863,
+      "per_class": {
+        "entailment": {
+          "p": 0.938,
+          "r": 0.1,
+          "f1": 0.181
+        },
+        "contradiction": {
+          "p": 0.379,
+          "r": 0.993,
+          "f1": 0.549
+        },
+        "neutral": {
+          "p": 1.0,
+          "r": 0.273,
+          "f1": 0.429
+        }
+      },
+      "confusion[rows=gold,cols=pred,order=entailment,contradiction,neutral]": [
+        [
+          15,
+          135,
+          0
+        ],
+        [
+          1,
+          149,
+          0
+        ],
+        [
+          0,
+          109,
+          41
+        ]
+      ]
+    },
+    "test_synth(TSLA)": {
+      "n": 600,
+      "accuracy": 0.4667,
+      "macro_f1": 0.4124,
+      "per_class": {
+        "entailment": {
+          "p": 0.8,
+          "r": 0.16,
+          "f1": 0.267
+        },
+        "contradiction": {
+          "p": 0.385,
+          "r": 0.975,
+          "f1": 0.552
+        },
+        "neutral": {
+          "p": 1.0,
+          "r": 0.265,
+          "f1": 0.419
+        }
+      },
+      "confusion[rows=gold,cols=pred,order=entailment,contradiction,neutral]": [
+        [
+          32,
+          168,
+          0
+        ],
+        [
+          5,
+          195,
+          0
+        ],
+        [
+          3,
+          144,
+          53
+        ]
+      ]
+    }
+  },
+  "fine-tuned NLI": {
+    "dev_synth(META)": {
+      "n": 450,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "per_class": {
+        "entailment": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        },
+        "contradiction": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        },
+        "neutral": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion[rows=gold,cols=pred,order=entailment,contradiction,neutral]": [
+        [
+          150,
+          0,
+          0
+        ],
+        [
+          0,
+          150,
+          0
+        ],
+        [
+          0,
+          0,
+          150
+        ]
+      ],
+      "ms_per_pair": 15.5
+    },
+    "test_synth(TSLA)": {
+      "n": 600,
+      "accuracy": 0.9667,
+      "macro_f1": 0.9667,
+      "per_class": {
+        "entailment": {
+          "p": 0.974,
+          "r": 0.925,
+          "f1": 0.949
+        },
+        "contradiction": {
+          "p": 0.929,
+          "r": 0.98,
+          "f1": 0.954
+        },
+        "neutral": {
+          "p": 1.0,
+          "r": 0.995,
+          "f1": 0.997
+        }
+      },
+      "confusion[rows=gold,cols=pred,order=entailment,contradiction,neutral]": [
+        [
+          185,
+          15,
+          0
+        ],
+        [
+          4,
+          196,
+          0
+        ],
+        [
+          1,
+          0,
+          199
+        ]
+      ],
+      "ms_per_pair": 15.3
+    }
+  },
+  "_training": {
+    "epochs": 3,
+    "best_dev_macro_f1": 1.0,
+    "train_seconds": 1055,
+    "model": "cross-encoder/nli-deberta-v3-xsmall",
+    "lora": false,
+    "lr": 3e-05,
+    "batch": 16,
+    "n_train": 3537,
+    "device": "cpu"
+  }
+}
